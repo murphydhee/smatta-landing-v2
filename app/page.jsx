@@ -1,12 +1,13 @@
-'use client';
+"use client";
 
-import scroll from '@/animations/scroll';
-import { split } from '@/animations/text';
-import Header from '@/components/Header';
-import Hero from '@/components/Hero';
-import Footer from '@/components/Footer';
-import LogoMarquee from '@/components/LogoMarquee';
-import React, { useEffect } from 'react';
+import scroll from "@/animations/scroll";
+import { split } from "@/animations/text";
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Footer from "@/components/Footer";
+import LogoMarquee from "@/components/LogoMarquee";
+import React, { useEffect } from "react";
+import LowerBanner from "@/components/LowerBanner";
 
 const HomePage = () => {
   useEffect(() => {
@@ -19,7 +20,8 @@ const HomePage = () => {
       <Header />
       <Hero />
       <LogoMarquee />
-        <Footer />
+      <LowerBanner />
+      <Footer />
     </>
   );
 };

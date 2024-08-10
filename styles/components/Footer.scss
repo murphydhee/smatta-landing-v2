@@ -1,14 +1,38 @@
 @use '/styles/main.scss' as *;
 
-.footer__container {
+.footer__layout {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   justify-content: space-between;
   gap: toRem(1.5em);
   background-color: #0A142F;
   padding: 4em;
   width: 100%;
+}
+
+.social__layout {
+  display: flex;
+  gap: 1em;
   align-items: center;
+  flex-direction: row;
+}
+
+.footer__lower__section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 2em;
+  border-top: 1px solid #FFFFFF;
+}
+
+.footer__container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: toRem(1.5em);
+  width: 100%;
+  align-items: center;
+  margin-bottom: 1.4em;
 }
 
 .column__one {
@@ -78,4 +102,8 @@
 .subscribe__layout {
   display: flex;
   align-items: center;
+
+  &__icon {
+    cursor: pointer;
+  }
 }
