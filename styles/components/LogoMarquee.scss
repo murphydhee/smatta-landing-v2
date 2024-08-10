@@ -1,0 +1,20 @@
+@use '/styles/main.scss' as *;
+
+.logoMarquee {
+  min-height: toRem(241);
+  background-color: #35353505;
+
+  display: flex;
+  flex-direction: column;
+  gap: toRem(41);
+
+  p {
+    font-weight: 400;
+    font-size: toRem(24);
+    line-height: toRem(30.24);
+    text-align: center;
+    color: #7b7979;
+  }
+
+  padding: toRem(34) toRem(56);
+}

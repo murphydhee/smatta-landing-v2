@@ -1,0 +1,56 @@
+@use '/styles/main.scss' as *;
+
+.logos {
+  display: flex;
+  overflow: hidden;
+
+  &__slide {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    gap: toRem(100);
+
+    &__image {
+      &--1 {
+        width: toRem(141.5);
+        height: toRem(44.43);
+        opacity: 0.5;
+      }
+
+      &--2 {
+        width: toRem(113.48);
+        height: toRem(56.74);
+        opacity: 0.5;
+      }
+
+      &--3 {
+        width: toRem(129.84);
+        height: toRem(58.55);
+        opacity: 0.5;
+      }
+
+      &--4 {
+        width: toRem(236.13);
+        height: toRem(69.1);
+        opacity: 0.6;
+      }
+
+      &--5 {
+        width: toRem(76.9);
+        height: toRem(101.65);
+        opacity: 0.5;
+      }
+
+      &--6 {
+        width: toRem(216.56);
+        height: toRem(57.24);
+        opacity: 0.5;
+      }
+    }
+  }
+
+  //   &__item {
+  //     flex: 0 0 auto;
+
+  //   }
+}

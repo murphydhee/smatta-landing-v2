@@ -1,0 +1,69 @@
+@use '/styles/main.scss' as *;
+
+.header__placeholder {
+  height: toRem(101);
+}
+
+.header {
+  position: fixed;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  background-color: $col-white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  height: toRem(101);
+
+  padding: toRem(30) toRem(52);
+
+  &__logo {
+    width: toRem(151);
+    height: toRem(41.18);
+  }
+
+  &__mid {
+    display: flex;
+    align-items: center;
+    gap: toRem(40);
+
+    &__text {
+      color: $col-black;
+      font-weight: 700;
+      font-size: toRem(16);
+      line-height: toRem(22.5);
+    }
+  }
+
+  &__button {
+    outline: none;
+    border: none;
+
+    width: toRem(106);
+    height: toRem(40);
+    background-color: $col-red;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: toRem(8);
+    gap: toRem(5);
+    cursor: pointer;
+
+    &__text {
+      font-weight: 600;
+      font-size: toRem(12);
+      line-height: toRem(16.88);
+      color: $col-white;
+    }
+
+    &__arrow {
+      width: toRem(14);
+      height: toRem(14);
+    }
+  }
+}
