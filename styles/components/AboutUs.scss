@@ -37,7 +37,7 @@
     &__image {
       width: 100%;
       height: toRem(287.47);
-      object-fit: cover;
+      object-fit: contain;
       margin: 0 auto;
       animation: scale-animation 3s infinite alternate ease-in-out;
     }
