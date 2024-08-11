@@ -1,0 +1,64 @@
+@use '/styles/main.scss' as *;
+
+.features__layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  min-height: 100vh;
+
+  &__text__section {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+}
+
+.features__main__text {
+  font-weight: 600;
+  font-size: toRem(60);
+  line-height: toRem(72);
+  text-align: center;
+  color: #222222;
+}
+
+.features__sub__text {
+ font-weight: 400;
+  font-size: toRem(28);
+  text-align: center;
+  line-height: toRem(40);
+  color: #334155;
+}
+
+.features__card__layout {
+  display: flex;
+  padding: 2em;
+  gap: 1em;
+}
+
+.feature__card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+  padding: 2.5em;
+  border-radius: toRem(48.88);
+  background-color: #FFE7E5;
+
+  &__text__section {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+  &__main__text {
+    font-weight: 600;
+    font-size: toRem(31.28);
+    line-height: toRem(46.92);
+    color: #353535;
+  }
+
+  &__sub__text {
+    font-weight: 400;
+    font-size: toRem(21.51);
+    line-height: toRem(27.37);
+    color: #35353599;
+  }
+}
