@@ -1,0 +1,50 @@
+@use '/styles/main.scss' as *;
+
+.lower__banner__layout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5em;
+  background-color: #e93223;
+  padding: 4em;
+  width: 100%;
+  &__main__text {
+    font-weight: 500;
+    font-size: toRem(48);
+    line-height: toRem(60.48);
+    text-align: center;
+    color: #ffffff;
+  }
+  &__sub__text {
+    font-weight: 400;
+    font-size: toRem(24);
+    line-height: toRem(28);
+    text-align: center;
+    color: #ffffff;
+  }
+}
+.button__text {
+  font-weight: 600;
+  font-size: toRem(20.38);
+  line-height: toRem(28.66);
+  color: #e93223;
+  cursor: pointer;
+}
+
+.lower__banner__button {
+  outline: none;
+  border: none;
+  padding: 1em;
+  background-color: $col-white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: toRem(8);
+  gap: toRem(5);
+  cursor: pointer;
+}
+
+.lower__banner__button__arrow {
+  color: $col-red;
+}
