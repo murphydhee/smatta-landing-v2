@@ -2,6 +2,7 @@
 
 import scroll from '@/animations/scroll';
 import { split } from '@/animations/text';
+import AboutUs from '@/components/AboutUs';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import LogoMarquee from '@/components/LogoMarquee';
@@ -18,6 +19,7 @@ const HomePage = () => {
       <Header />
       <Hero />
       <LogoMarquee />
+      <AboutUs />
     </>
   );
 };

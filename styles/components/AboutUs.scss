@@ -1,0 +1,86 @@
+@use '/styles/main.scss' as *;
+
+.aboutUs {
+  padding-top: toRem(110);
+  padding-bottom: toRem(175.19);
+
+  &__top {
+    width: toRem(979);
+    height: fit-content;
+    margin: 0 auto;
+
+    &__heading {
+      font-weight: 600;
+      font-size: toRem(60);
+      line-height: toRem(72);
+      color: #000000;
+      text-align: center;
+    }
+
+    &__textBox {
+      &__text {
+        font-weight: 400;
+        font-size: toRem(28);
+        line-height: toRem(40);
+        text-align: center;
+        color: #334155;
+        padding-top: toRem(40);
+      }
+    }
+  }
+
+  &__bottom {
+    padding-top: toRem(110);
+    width: 80%;
+    margin: 0 auto;
+
+    &__image {
+      width: 100%;
+      height: toRem(287.47);
+      object-fit: cover;
+      margin: 0 auto;
+      animation: scale-animation 3s infinite alternate ease-in-out;
+    }
+  }
+
+  &__buttonWrapper {
+    margin-top: toRem(110);
+    &__button {
+      margin: 0 auto;
+      outline: none;
+      border: none;
+
+      width: toRem(237.57);
+      height: toRem(89.81);
+      background-color: $col-red;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: toRem(17.96);
+      gap: toRem(11.23);
+      cursor: pointer;
+
+      &__text {
+        font-weight: 600;
+        font-size: toRem(26.94);
+        line-height: toRem(37.89);
+        color: $col-white;
+      }
+
+      &__arrow {
+        width: toRem(31.43);
+        height: toRem(31.43);
+      }
+    }
+  }
+}
+
+@keyframes scale-animation {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
