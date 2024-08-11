@@ -1,7 +1,8 @@
 @use '/styles/main.scss' as *;
 
 .cTools {
-  padding: toRem(45) !important;
+  padding: toRem(45);
+  padding-bottom: toRem(89.5);
 
   &__box {
     width: 100%;

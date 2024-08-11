@@ -3,6 +3,7 @@
 import scroll from '@/animations/scroll';
 import { split } from '@/animations/text';
 import AboutUs from '@/components/AboutUs';
+import CallToAction from '@/components/CallToAction';
 import CollaborationTools from '@/components/CollaborationTools';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -22,6 +23,7 @@ const HomePage = () => {
       <LogoMarquee />
       <AboutUs />
       <CollaborationTools />
+      <CallToAction />
     </>
   );
 };
