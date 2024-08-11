@@ -36,12 +36,12 @@ const Footer = () => {
                 <a className="footer__sub__text">Home</a>
               </div>
               <div href="/privacy-policy">
-                <a className="footer__sub__text">Privacy Policy</a>
+                <a className="footer__sub__text">About</a>
               </div>
             </div>
             <div className="footer__quick__links">
               <div href="/about">
-                <a className="footer__sub__text">About</a>
+                <a className="footer__sub__text">Privacy Policy</a>
               </div>
               <div href="/terms-of-service">
                 <a className="footer__sub__text">Terms of Service</a>

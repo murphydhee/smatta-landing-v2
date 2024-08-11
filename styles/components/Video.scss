@@ -1,0 +1,17 @@
+@use '/styles/main.scss' as *;
+
+.video__layout {
+  display: flex;
+  padding: 2em;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+
+  &__main__text {
+    font-weight: 600;
+    font-size: toRem(60);
+    line-height: toRem(85);
+    text-align: center;
+    color: #000000;
+  }
+}

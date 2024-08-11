@@ -9,6 +9,7 @@ import LogoMarquee from "@/components/LogoMarquee";
 import React, { useEffect } from "react";
 import LowerBanner from "@/components/LowerBanner";
 import Features from "@/components/Features";
+import Video from "@/components/Video";
 
 const HomePage = () => {
   useEffect(() => {
@@ -21,6 +22,7 @@ const HomePage = () => {
       <Header />
       <Hero />
       <LogoMarquee />
+      <Video />
       <Features />
       <LowerBanner />
       <Footer />
