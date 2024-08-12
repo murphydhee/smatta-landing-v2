@@ -1,10 +1,7 @@
-'use client';
+"use client";
 
 import scroll from '@/animations/scroll';
 import { split } from '@/animations/text';
-import AboutUs from '@/components/AboutUs';
-import CallToAction from '@/components/CallToAction';
-import CollaborationTools from '@/components/CollaborationTools';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import LogoMarquee from '@/components/LogoMarquee';
@@ -21,6 +18,10 @@ const HomePage = () => {
       <Header />
       <Hero />
       <LogoMarquee />
+      <Video />
+      <Features />
+      <LowerBanner />
+      <Footer />
       <AboutUs />
       <CollaborationTools />
       <CallToAction />
