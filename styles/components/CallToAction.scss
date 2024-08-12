@@ -1,12 +1,14 @@
 @use '/styles/main.scss' as *;
 
 .cta {
-  padding-left: toRem(77);
-  padding-right: toRem(77);
+  padding-bottom: toRem(167);
   &__top {
     display: flex;
     justify-content: space-between;
     padding-bottom: toRem(92);
+
+    padding-left: toRem(77);
+    padding-right: toRem(77);
 
     &__arrow {
       width: toRem(67);
@@ -52,6 +54,15 @@
         margin: 0 auto;
         color: #ffffff;
       }
+    }
+  }
+
+  &__bottom {
+    &__image {
+      width: toRem(338.16);
+      height: toRem(409.95);
+      object-fit: cover;
+      border-radius: toRem(28.34);
     }
   }
 }
