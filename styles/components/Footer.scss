@@ -8,6 +8,11 @@
   background-color: #0A142F;
   padding: 6.5em;
   width: 100%;
+
+  @media screen and (max-width: 765px) {
+    display: flex;
+    flex-direction: column;
+  }
 }
 
 .social__layout {
@@ -23,6 +28,11 @@
   justify-content: space-between;
   padding-top: 2em;
   border-top: 1px solid #FFFFFF;
+  
+  @media screen and (max-width: 765px) {
+    display: flex;
+    flex-direction: column;
+  }
 }
 
 .footer__container {
@@ -33,6 +43,11 @@
   width: 100%;
   align-items: center;
   margin-bottom: 1.4em;
+
+  @media screen and (max-width: 765px) {
+    display: flex;
+    flex-direction: column;
+  }
 }
 
 .column__one {

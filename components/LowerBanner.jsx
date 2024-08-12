@@ -16,7 +16,7 @@ const LowerBanner = () => {
         card required.
       </h3>
       <button className="lower__banner__button">
-        <p className="button__text">Try for free</p>
+        <p className="button__text">Join Waitlist</p>
         <Image
           className="lower__banner__button__arrow"
           src={arrowRight}

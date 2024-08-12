@@ -52,7 +52,7 @@ const Footer = () => {
         {/*Third Column*/}
         <div className="column__three">
           <div>
-            <h4 className="footer__header__text">Subscribe</h4>
+            <h4 className="footer__header__text">Subscribe to newsletter</h4>
           </div>
           <div className="quick__links__section">
             <div className="subscribe__layout">
