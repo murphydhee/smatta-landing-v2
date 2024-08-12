@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "@/styles/components/Features.scss";
 import TeamFormation from "@/assets/images/team-formation.webp";
 import TeamChemistry from "@/assets/images/team-chemistry.webp";
@@ -7,11 +7,10 @@ import TeamBuilding from "@/assets/images/team-building.webp";
 import Image from "next/image";
 
 const Features = () => {
-  // State to manage which set of features is visible
   const [showFirstSet, setShowFirstSet] = useState(true);
   const [currentCard, setCurrentCard] = useState(0);
 
-  const mobileFeatures = [
+  const features = [
     {
       image: TeamFormation,
       title: "Team Formation",
@@ -34,15 +33,25 @@ const Features = () => {
     },
   ];
 
-  // Toggle the feature cards
-  const toggleFeatures = () => {
-    setShowFirstSet(!showFirstSet);
-  };
+  // Auto-scrolling logic
+  useEffect(() => {
+    const interval = setInterval(() => {
+      if (window.innerWidth > 765) {
+        // Desktop view: toggle between card sets
+        setShowFirstSet((prev) => !prev);
+      } else {
+        // Mobile view: cycle through individual cards
+        setCurrentCard((prevCard) => (prevCard + 1) % features.length);
+      }
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, [features.length]);
 
   return (
     <section>
       <div className="features__layout">
-        {/*Header*/}
+        {/* Header */}
         <div className="features__layout__text__section">
           <h2 className="features__main__text">Our features</h2>
           <p className="features__sub__text">
@@ -53,13 +62,12 @@ const Features = () => {
             smoothly from start to finish.
           </p>
         </div>
-        {/*Features Cards*/}
+        {/* Features Cards - Desktop */}
         <div className="features__card__layout">
           {showFirstSet ? (
             <>
               {/* TEAM FORMATION */}
               <div className="feature__card">
-                {/*Image*/}
                 <div>
                   <Image
                     src={TeamFormation}
@@ -68,7 +76,6 @@ const Features = () => {
                   />
                 </div>
                 <div className="feature__card__text__section">
-                  {/*Text*/}
                   <h3 className="feature__card__main__text">Team Formation</h3>
                   <p className="feature__card__sub__text">
                     Effortlessly craft winning team structures <br /> that
@@ -78,7 +85,6 @@ const Features = () => {
               </div>
               {/* TEAM BUILDING */}
               <div className="feature__card">
-                {/*Image*/}
                 <div>
                   <Image
                     src={TeamBuilding}
@@ -87,7 +93,6 @@ const Features = () => {
                   />
                 </div>
                 <div className="feature__card__text__section">
-                  {/*Text*/}
                   <h3 className="feature__card__main__text">Team Building</h3>
                   <p className="feature__card__sub__text">
                     Easily create, select, and manage high- <br /> performing
@@ -100,7 +105,6 @@ const Features = () => {
             <>
               {/* TEAM CHEMISTRY */}
               <div className="feature__card">
-                {/*Image*/}
                 <div>
                   <Image
                     src={TeamChemistry}
@@ -109,7 +113,6 @@ const Features = () => {
                   />
                 </div>
                 <div className="feature__card__text__section">
-                  {/*Text*/}
                   <h3 className="feature__card__main__text">
                     Team Chemistry Calculator
                   </h3>
@@ -122,7 +125,6 @@ const Features = () => {
               </div>
               {/* PROJECT MANAGEMENT */}
               <div className="feature__card">
-                {/*Image*/}
                 <div>
                   <Image
                     src={ProjectMgt}
@@ -131,7 +133,6 @@ const Features = () => {
                   />
                 </div>
                 <div className="feature__card__text__section">
-                  {/*Text*/}
                   <h3 className="feature__card__main__text">
                     Project Management
                   </h3>
@@ -144,27 +145,26 @@ const Features = () => {
             </>
           )}
         </div>
-        {/* Feature cards Mobile */}
+        {/* Features Cards - Mobile */}
         <div className="features__card__mobile__layout">
           <div className="feature__card">
             <div>
               <Image
-                src={mobileFeatures[currentCard].image}
+                src={features[currentCard].image}
                 alt="feature image"
                 className="feature__card__image"
               />
             </div>
             <div className="feature__card__text__section">
               <h3 className="feature__card__main__text">
-                {mobileFeatures[currentCard].title}
+                {features[currentCard].title}
               </h3>
               <p className="feature__card__sub__text">
-                {mobileFeatures[currentCard].text}
+                {features[currentCard].text}
               </p>
             </div>
           </div>
         </div>
-        
         {/* CARD SCROLLER NAVIGATOR */}
         <div className="scroll__section">
           <div
@@ -173,12 +173,12 @@ const Features = () => {
           ></div>
           <div
             className={`scroll__circle ${!showFirstSet ? "active__scroll" : "inactive__scroll"}`}
-            onClick={toggleFeatures}
+            onClick={() => setShowFirstSet(false)}
           ></div>
         </div>
         {/* MOBILE CARD SCROLLER NAVIGATOR */}
         <div className="mobile__scroll__section">
-          {mobileFeatures.map((_, index) => (
+          {features.map((_, index) => (
             <div
               key={index}
               className={`scroll__circle ${
