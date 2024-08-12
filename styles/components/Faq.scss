@@ -1,0 +1,67 @@
+@use '/styles/main.scss' as *;
+
+.faq {
+  padding-bottom: toRem(175);
+
+  &__box {
+    width: toRem(1064);
+    height: toRem(864);
+    border-radius: toRem(30);
+    background-color: #f6f6f6;
+    margin: 0 auto;
+    position: relative;
+
+    padding-top: toRem(129);
+    padding-left: toRem(87);
+    padding-right: toRem(87);
+
+    &__rRect {
+      width: toRem(158);
+      height: toRem(270);
+      position: absolute;
+      top: toRem(96);
+      right: toRem(75);
+    }
+
+    &__bottomIcon {
+      width: toRem(455.42);
+      height: toRem(226);
+      position: absolute;
+      bottom: toRem(24);
+      right: 0;
+    }
+
+    &__ellipse {
+      width: toRem(42);
+      height: toRem(42);
+      position: absolute;
+      top: toRem(125);
+      right: toRem(100);
+      z-index: 2;
+    }
+
+    &__ellipseBottom {
+      width: toRem(42);
+      height: toRem(42);
+      position: absolute;
+      bottom: toRem(85);
+      right: toRem(216);
+      z-index: 2;
+    }
+
+    &__heading {
+      font-size: toRem(32);
+      font-weight: 400;
+      line-height: toRem(48);
+      color: #222222;
+    }
+
+    &__text {
+      font-size: toRem(48);
+      font-weight: 600;
+      line-height: toRem(72);
+      text-align: left;
+      color: #222222;
+    }
+  }
+}
