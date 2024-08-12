@@ -8,19 +8,19 @@ const AboutUs = () => {
   return (
     <div className="aboutUs">
       <div className="aboutUs__top">
-        <p className="aboutUs__top__heading" data-animation="h">
+        <p className="aboutUs__top__heading" >
           Who can use Colonees AI?
         </p>
         <div className="aboutUs__top__textBox">
-          <p className="aboutUs__top__textBox__text" data-animation="h">
+          <p className="aboutUs__top__textBox__text">
             Colonees is an AI for building and managing winning teams. Period!
           </p>
-          <p className="aboutUs__top__textBox__text" data-animation="h">
+          <p className="aboutUs__top__textBox__text">
             Our AI will enable organisations of all sizes to build highly
             efficient teams, leveraging our proprietary intelligent team
             formation and team bonding system.
           </p>
-          <p className="aboutUs__top__textBox__text" data-animation="h">
+          <p className="aboutUs__top__textBox__text">
             It’s the perfect solution for talents and professionals seeking to
             work in hybrid or remote environments with global companies.
           </p>

@@ -29,10 +29,10 @@ const Hero = () => {
   return (
     <div className="hero" ref={containerRef}>
       <div className="hero__top">
-        <p className="hero__top__heading" data-animation="p">
+        <p className="hero__top__heading">
           AI for building and managing winning teams
         </p>
-        <p data-animation="p" className="hero__top__text">
+        <p className="hero__top__text">
           Collaborate with us as we build the most intelligent system out of
           Africa that will redefine the hiring and global work process.{' '}
         </p>

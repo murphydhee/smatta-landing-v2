@@ -17,7 +17,7 @@ import React, { useEffect } from 'react';
 const HomePage = () => {
   useEffect(() => {
     scroll();
-    split();
+    // split();
   }, []);
 
   return (

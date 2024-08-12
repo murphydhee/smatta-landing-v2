@@ -1,5 +1,5 @@
 import React from "react";
-import arrowRight from "@/assets/svgs/arrow-right.svg";
+import arrowRight from "@/assets/svgs/arrow-right-small.svg";
 import "@/styles/components/LowerBanner.scss";
 import Image from "next/image";
 
