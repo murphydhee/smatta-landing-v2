@@ -5,13 +5,36 @@ import arrowLeft from '@/assets/svgs/arrow-left.svg';
 import arrowiRight from '@/assets/svgs/arrow-right.svg';
 import Image from 'next/image';
 import '@/styles/components/CallToAction.scss';
+import { Splide, SplideSlide } from '@splidejs/react-splide';
+import { AutoScroll } from '@splidejs/splide-extension-auto-scroll';
+import { useMediaQuery } from 'react-responsive';
+import '@splidejs/react-splide/css';
+import image1 from '@/assets/images/Rectangle-95.webp';
+import image2 from '@/assets/images/Rectangle-96.webp';
+import image3 from '@/assets/images/Rectangle-97.webp';
+import image4 from '@/assets/images/man-on-suit.webp';
+
+const images = [image1, image2, image3, image4];
 
 const CallToAction = () => {
+  const isTablet = useMediaQuery({ query: '(max-width: 865px)' });
+  const isMobile = useMediaQuery({ query: '(max-width: 500px)' });
+
   const [isBusiness, setIsBusiness] = useState(true);
 
   const handleToggle = () => {
     setIsBusiness((prevIsBusiness) => !prevIsBusiness);
   };
+
+  let perPageValue;
+
+  if (isMobile) {
+    perPageValue = 2;
+  } else if (isTablet) {
+    perPageValue = 2;
+  } else {
+    perPageValue = 4;
+  }
 
   return (
     <div className="cta">
@@ -39,6 +62,37 @@ const CallToAction = () => {
           alt="arrow"
           className="cta__top__arrow"
         />
+      </div>
+      <div className="cta__bottom">
+        <Splide
+          extensions={{ AutoScroll }}
+          options={{
+            type: 'loop',
+            gap: '1.5rem',
+            perPage: perPageValue,
+            arrows: false,
+            pagination: false,
+            rewind: true,
+            rewindByDrag: true,
+            easingFunc: (t) =>
+              t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2,
+            autoScroll: {
+              pauseOnHover: false,
+            },
+          }}
+        >
+          {images.map((image, index) => {
+            return (
+              <SplideSlide key={index}>
+                <Image
+                  src={image}
+                  alt="highlights"
+                  className="cta__bottom__image"
+                />
+              </SplideSlide>
+            );
+          })}
+        </Splide>
       </div>
     </div>
   );
