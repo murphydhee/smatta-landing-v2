@@ -21,7 +21,7 @@ const Video = () => {
         </div>
         {/*VIDEO CARD*/}
         <div>
-          <video controls preload="none" className="video__card">
+          <video controls preload="" className="video__card">
             <source src="@/public/videos/col-vid.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
