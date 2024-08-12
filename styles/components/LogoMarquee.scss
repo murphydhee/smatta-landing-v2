@@ -17,4 +17,8 @@
   }
 
   padding: toRem(34) toRem(56);
+
+  @media screen and (max-width: 765px) {
+    width: 100%;
+  }
 }

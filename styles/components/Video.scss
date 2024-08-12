@@ -1,4 +1,4 @@
-@use '/styles/main.scss' as *;
+@use "/styles/main.scss" as *;
 
 .video__layout {
   display: flex;
@@ -7,6 +7,10 @@
   flex-direction: column;
   align-items: center;
   gap: 2em;
+  @media screen and (max-width: 765px) {
+    width: 100%;
+    padding: 2em;
+  }
 
   &__header__text {
     display: flex;
@@ -20,6 +24,12 @@
     line-height: toRem(85);
     text-align: center;
     color: #000000;
+
+    @media screen and (max-width: 765px) {
+      font-weight: 400;
+      font-size: toRem(36);
+      line-height: toRem(35);
+    }
   }
 }
 
@@ -28,4 +38,9 @@
   height: toRem(623);
   padding: 2em;
   border-radius: 50px;
+
+  @media screen and (max-width: 765px) {
+    width: 100%;
+    padding: 1em;
+  }
 }

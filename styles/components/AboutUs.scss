@@ -1,4 +1,4 @@
-@use '/styles/main.scss' as *;
+@use "/styles/main.scss" as *;
 
 .aboutUs {
   padding-top: toRem(110);
@@ -9,12 +9,23 @@
     height: fit-content;
     margin: 0 auto;
 
+    @media screen and (max-width: 765px) {
+      width: 100%;
+      padding: 1em;
+    }
+
     &__heading {
       font-weight: 600;
       font-size: toRem(60);
-      line-height: toRem(72);
+      line-height: toRem(35.02);
       color: #000000;
       text-align: center;
+
+      @media screen and (max-width: 765px) {
+        font-weight: 600;
+        font-size: toRem(40);
+        line-height: toRem(52);
+      }
     }
 
     &__textBox {
@@ -25,6 +36,12 @@
         text-align: center;
         color: #334155;
         padding-top: toRem(40);
+
+        @media screen and (max-width: 765px) {
+          font-weight: 600;
+          font-size: toRem(16);
+          line-height: toRem(18);
+        }
       }
     }
   }
@@ -34,17 +51,29 @@
     width: 80%;
     margin: 0 auto;
 
+    @media screen and (max-width: 765px) {
+      padding-top: 2em;
+      justify-content: center;
+    }
+
     &__image {
       width: 100%;
       height: toRem(287.47);
       object-fit: contain;
       margin: 0 auto;
       animation: scale-animation 3s infinite alternate ease-in-out;
+
+      @media screen and (max-width: 765px) {
+        justify-content: center;
+      }
     }
   }
 
   &__buttonWrapper {
     margin-top: toRem(110);
+    @media screen and (max-width: 765px) {
+      margin-top: toRem(16s);
+    }
     &__button {
       margin: 0 auto;
       outline: none;

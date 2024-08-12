@@ -1,10 +1,14 @@
-@use '/styles/main.scss' as *;
+@use "/styles/main.scss" as *;
 
 .features__layout {
   display: flex;
   flex-direction: column;
   gap: 1em;
-  min-height: 100vh;
+
+  @media screen and (max-width: 765px) {
+    width: 100%;
+    padding: 1em;
+  }
 
   &__text__section {
     display: flex;
@@ -19,20 +23,48 @@
   line-height: toRem(72);
   text-align: center;
   color: #222222;
+
+  @media screen and (max-width: 765px) {
+    font-weight: 400;
+    font-size: toRem(34);
+    line-height: toRem(30);
+  }
 }
 
 .features__sub__text {
- font-weight: 400;
+  font-weight: 400;
   font-size: toRem(28);
   text-align: center;
   line-height: toRem(40);
   color: #334155;
+
+  @media screen and (max-width: 765px) {
+    font-weight: 400;
+    font-size: toRem(16);
+    line-height: toRem(24);
+  }
 }
 
 .features__card__layout {
   display: flex;
   padding: 2em;
-  gap: 1em;
+  gap: 2em;
+  justify-content: center;
+
+  @media screen and (max-width: 765px) {
+    display: none;
+  }
+}
+
+.features__card__mobile__layout {
+  display: none;
+
+  @media screen and (max-width: 765px) {
+    display: flex;
+    padding: 1em;
+    justify-content: center;
+    align-items: center;
+  }
 }
 
 .feature__card {
@@ -41,7 +73,19 @@
   gap: 1.5em;
   padding: 2.5em;
   border-radius: toRem(48.88);
-  background-color: #FFE7E5;
+  background-color: #ffe7e5;
+  width: toRem(569.64);
+  height: toRem(711.38);
+
+  @media screen and (max-width: 765px) {
+    width: 100%;
+    height: 100%;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+  }
 
   &__text__section {
     display: flex;
@@ -61,4 +105,63 @@
     line-height: toRem(27.37);
     color: #35353599;
   }
+}
+
+.scroll__section {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5em;
+
+  @media screen and (max-width: 765px) {
+    display: none;
+  }
+}
+
+.active__scroll {
+  padding: 0.5em;
+  background-color: $col-red;
+  width: toRem(111);
+  border-radius: toRem(95.35);
+  cursor: pointer;
+}
+
+.inactive__scroll {
+  padding: 0.5em;
+  background-color: #ffe7e5;
+  width: toRem(61);
+  border-radius: toRem(95.35);
+  cursor: pointer;
+}
+
+.mobile__scroll__section {
+  display: none;
+
+  @media screen and (max-width: 765px) {
+    display: flex;
+    flex-direction: row;
+    width: toRem(200);
+    gap: 1em;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1.5em;
+  }
+}
+
+.active__scroll {
+  padding: 0.5em;
+  background-color: $col-red;
+  width: toRem(111);
+  border-radius: toRem(95.35);
+  cursor: pointer;
+}
+
+.inactive__scroll {
+  padding: 0.5em;
+  background-color: #ffe7e5;
+  width: toRem(61);
+  border-radius: toRem(95.35);
+  cursor: pointer;
 }

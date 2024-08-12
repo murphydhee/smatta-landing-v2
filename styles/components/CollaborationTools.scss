@@ -1,4 +1,4 @@
-@use '/styles/main.scss' as *;
+@use "/styles/main.scss" as *;
 
 .cTools {
   padding: toRem(45);
@@ -11,6 +11,11 @@
     background-color: #f7f7f7;
     padding-top: toRem(122);
     padding-inline: toRem(50.82);
+
+    @media screen and (max-width: 765px) {
+      width: 100%;
+      height: 100%;
+    }
 
     &__inner {
       display: flex;
@@ -30,6 +35,12 @@
         letter-spacing: 0.02em;
         color: #353535;
         text-align: center;
+
+        @media screen and (max-width: 765px) {
+          font-weight: 600;
+          font-size: toRem(24);
+          line-height: toRem(24);
+        }
       }
 
       &__text {
@@ -39,11 +50,22 @@
         letter-spacing: 0.01em;
         text-align: center;
         color: rgba(53, 53, 53, 0.6);
+
+        @media screen and (max-width: 765px) {
+          font-weight: 400;
+          font-size: toRem(16);
+          line-height: toRem(15);
+        }
+        
       }
 
       &__wrapper {
         width: 100%;
         margin-top: toRem(18.49);
+        @media screen and (max-width: 765px) {
+          width: 100%;
+          border: 1px solid green ;
+        }
 
         display: flex;
         flex-direction: column;
@@ -58,6 +80,13 @@
           align-items: center;
           justify-content: space-between;
           flex-wrap: wrap;
+
+          @media screen and (max-width: 765px) {
+            display: grid;
+            gap: 1em;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto;
+          }
 
           &__card {
             width: toRem(284.47);
