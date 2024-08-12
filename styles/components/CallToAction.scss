@@ -1,0 +1,57 @@
+@use '/styles/main.scss' as *;
+
+.cta {
+  padding-left: toRem(77);
+  padding-right: toRem(77);
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: toRem(92);
+
+    &__arrow {
+      width: toRem(67);
+      height: toRem(67);
+
+      margin-top: toRem(71);
+      cursor: pointer;
+    }
+
+    &__mid {
+      width: toRem(653);
+      height: toRem(324);
+
+      display: flex;
+      flex-direction: column;
+      gap: toRem(41);
+
+      &__heading {
+        font-size: toRem(60);
+        font-weight: 600;
+        line-height: toRem(72);
+        text-align: center;
+        color: #000000;
+      }
+
+      &__text {
+        font-size: toRem(28);
+        font-weight: 400;
+        line-height: toRem(40);
+        text-align: center;
+        color: #334155;
+      }
+
+      &__button {
+        width: toRem(120);
+        height: toRem(50);
+        border-radius: toRem(8);
+        background-color: #e93223;
+
+        font-size: toRem(14);
+        font-weight: 700;
+        line-height: toRem(19.69);
+        margin: 0 auto;
+        color: #ffffff;
+      }
+    }
+  }
+}
