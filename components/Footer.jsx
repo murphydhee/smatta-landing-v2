@@ -5,9 +5,9 @@ import arrow from "@/assets/svgs/right-arrow-icon.svg";
 import Linkedin from "@/assets/svgs/Linkedin.svg";
 import Image from "next/image";
 import Twitter from "@/assets/svgs/Twitter.svg";
-import Facebook from "@/assets/svgs/Facebook.svg";
+import Facebook from "@/assets/svgs/facebook.svg";
 import Instagram from "@/assets/svgs/Instagram.svg";
-import Link from "next/link";
+
 
 const Footer = () => {
   return (
