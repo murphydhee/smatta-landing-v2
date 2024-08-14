@@ -1,17 +1,22 @@
-@use "/styles/main.scss" as *;
+@use '/styles/main.scss' as *;
 
 .aboutUs {
   padding-top: toRem(110);
   padding-bottom: toRem(175.19);
+
+  @include media('<=tablet') {
+    padding-bottom: toRem(120);
+  }
 
   &__top {
     width: toRem(979);
     height: fit-content;
     margin: 0 auto;
 
-    @media screen and (max-width: 765px) {
+    @include media('<=tablet') {
+      padding-left: toRem(35);
+      padding-right: toRem(35);
       width: 100%;
-      padding: 1em;
     }
 
     &__heading {
@@ -21,10 +26,11 @@
       color: #000000;
       text-align: center;
 
-      @media screen and (max-width: 765px) {
+      @include media('<=tablet') {
+        font-size: toRem(34);
         font-weight: 600;
-        font-size: toRem(40);
-        line-height: toRem(52);
+        line-height: toRem(35.02);
+        text-align: center;
       }
     }
 
@@ -37,10 +43,9 @@
         color: #334155;
         padding-top: toRem(40);
 
-        @media screen and (max-width: 765px) {
-          font-weight: 600;
+        @include media('<=tablet') {
           font-size: toRem(16);
-          line-height: toRem(18);
+          line-height: toRem(20.16);
         }
       }
     }
@@ -51,7 +56,7 @@
     width: 80%;
     margin: 0 auto;
 
-    @media screen and (max-width: 765px) {
+    @include media('<=tablet') {
       padding-top: 2em;
       justify-content: center;
     }
@@ -63,7 +68,7 @@
       margin: 0 auto;
       animation: scale-animation 3s infinite alternate ease-in-out;
 
-      @media screen and (max-width: 765px) {
+      @include media('<=tablet') {
         justify-content: center;
       }
     }
@@ -71,8 +76,8 @@
 
   &__buttonWrapper {
     margin-top: toRem(110);
-    @media screen and (max-width: 765px) {
-      margin-top: toRem(16s);
+    @include media('<=tablet') {
+      margin-top: toRem(50);
     }
     &__button {
       margin: 0 auto;

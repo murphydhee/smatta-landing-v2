@@ -1,10 +1,10 @@
-import React, { useState, useEffect } from "react";
-import "@/styles/components/Features.scss";
-import TeamFormation from "@/assets/images/team-formation.webp";
-import TeamChemistry from "@/assets/images/team-chemistry.webp";
-import ProjectMgt from "@/assets/images/project-mgt.webp";
-import TeamBuilding from "@/assets/images/team-building.webp";
-import Image from "next/image";
+import React, { useState, useEffect } from 'react';
+import '@/styles/components/Features.scss';
+import TeamFormation from '@/assets/images/team-formation.webp';
+import TeamChemistry from '@/assets/images/team-chemistry.webp';
+import ProjectMgt from '@/assets/images/project-mgt.webp';
+import TeamBuilding from '@/assets/images/team-building.webp';
+import Image from 'next/image';
 
 const Features = () => {
   const [showFirstSet, setShowFirstSet] = useState(true);
@@ -13,23 +13,23 @@ const Features = () => {
   const features = [
     {
       image: TeamFormation,
-      title: "Team Formation",
-      text: "Effortlessly craft winning team structures that improve your brand’s overall experience.",
+      title: 'Team Formation',
+      text: 'Effortlessly craft winning team structures that improve your brand’s overall experience.',
     },
     {
       image: TeamBuilding,
-      title: "Team Building",
-      text: "Easily create, select, and manage high-performing teams with Colonees AI.",
+      title: 'Team Building',
+      text: 'Easily create, select, and manage high-performing teams with Colonees AI.',
     },
     {
       image: TeamChemistry,
-      title: "Team Chemistry Calculator",
-      text: "Go deeper into team dynamics by analyzing chemistry, performance, and success with our advanced team chemistry calculator.",
+      title: 'Team Chemistry Calculator',
+      text: 'Go deeper into team dynamics by analyzing chemistry, performance, and success with our advanced team chemistry calculator.',
     },
     {
       image: ProjectMgt,
-      title: "Project Management",
-      text: "Access a comprehensive suite of tools, including project management, to enhance business efficiency.",
+      title: 'Project Management',
+      text: 'Access a comprehensive suite of tools, including project management, to enhance business efficiency.',
     },
   ];
 
@@ -43,7 +43,7 @@ const Features = () => {
         // Mobile view: cycle through individual cards
         setCurrentCard((prevCard) => (prevCard + 1) % features.length);
       }
-    }, 3000);
+    }, 10000);
 
     return () => clearInterval(interval);
   }, [features.length]);
@@ -168,11 +168,11 @@ const Features = () => {
         {/* CARD SCROLLER NAVIGATOR */}
         <div className="scroll__section">
           <div
-            className={`scroll__circle ${showFirstSet ? "active__scroll" : "inactive__scroll"}`}
+            className={`scroll__circle ${showFirstSet ? 'active__scroll' : 'inactive__scroll'}`}
             onClick={() => setShowFirstSet(true)}
           ></div>
           <div
-            className={`scroll__circle ${!showFirstSet ? "active__scroll" : "inactive__scroll"}`}
+            className={`scroll__circle ${!showFirstSet ? 'active__scroll' : 'inactive__scroll'}`}
             onClick={() => setShowFirstSet(false)}
           ></div>
         </div>
@@ -182,7 +182,7 @@ const Features = () => {
             <div
               key={index}
               className={`scroll__circle ${
-                currentCard === index ? "active__scroll" : "inactive__scroll"
+                currentCard === index ? 'active__scroll' : 'inactive__scroll'
               }`}
               onClick={() => setCurrentCard(index)}
             ></div>

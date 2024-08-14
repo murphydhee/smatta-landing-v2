@@ -9,12 +9,22 @@
   background-color: #e93223;
   padding: 4em;
   width: 100%;
+
+  // @include media('<=tablet') {
+  //   padding-left: 1rem;
+  //   padding-right: 1rem;
+  // }
   &__main__text {
     font-weight: 500;
     font-size: toRem(48);
     line-height: toRem(60.48);
     text-align: center;
     color: #ffffff;
+
+    @include media('<=tablet') {
+      font-size: toRem(30);
+      line-height: toRem(40);
+    }
   }
   &__sub__text {
     font-weight: 400;
@@ -22,6 +32,11 @@
     line-height: toRem(28);
     text-align: center;
     color: #ffffff;
+
+    @include media('<=tablet') {
+      font-size: toRem(20);
+      line-height: toRem(28);
+    }
   }
 }
 .button__text {

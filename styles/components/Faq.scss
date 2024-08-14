@@ -3,6 +3,10 @@
 .faq {
   padding-bottom: toRem(175);
 
+  @include media('<=tablet') {
+    padding-bottom: toRem(120);
+  }
+
   &__box {
     width: toRem(1064);
     height: toRem(864);
@@ -14,6 +18,15 @@
     padding-top: toRem(129);
     padding-left: toRem(87);
     padding-right: toRem(87);
+
+    @include media('<=tablet') {
+      width: 90%;
+      height: fit-content;
+      padding-left: toRem(22);
+      padding-right: toRem(22);
+      padding-top: toRem(34);
+      padding-bottom: toRem(34);
+    }
 
     &__rRect {
       width: toRem(158);
@@ -54,6 +67,13 @@
       font-weight: 400;
       line-height: toRem(48);
       color: #222222;
+
+      @include media('<=tablet') {
+        font-size: toRem(28);
+        font-weight: 400;
+        line-height: toRem(48);
+        margin-bottom: toRem(7);
+      }
     }
 
     &__text {
@@ -62,6 +82,13 @@
       line-height: toRem(72);
       text-align: left;
       color: #222222;
+
+      @include media('<=tablet') {
+        font-size: toRem(30);
+        font-weight: 600;
+        line-height: toRem(18.54);
+        text-align: left;
+      }
     }
   }
 }

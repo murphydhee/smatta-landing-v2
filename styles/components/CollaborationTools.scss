@@ -1,4 +1,4 @@
-@use "/styles/main.scss" as *;
+@use '/styles/main.scss' as *;
 
 .cTools {
   padding: toRem(45);
@@ -6,21 +6,27 @@
 
   &__box {
     width: 100%;
-    min-height: toRem(680.39);
+    height: toRem(680.39);
     border-radius: toRem(48.88);
     background-color: #f7f7f7;
     padding-top: toRem(122);
     padding-inline: toRem(50.82);
+    box-sizing: border-box;
 
-    @media screen and (max-width: 765px) {
-      width: 100%;
-      height: 100%;
+    @include media('<=tablet') {
+      height: toRem(450);
+      padding-top: toRem(48);
+      padding-inline: toRem(17);
     }
 
     &__inner {
       display: flex;
       flex-direction: column;
       gap: toRem(50);
+
+      @include media('<=tablet') {
+        gap: toRem(20);
+      }
 
       &__image {
         width: toRem(214.09);
@@ -36,7 +42,7 @@
         color: #353535;
         text-align: center;
 
-        @media screen and (max-width: 765px) {
+        @include media('<=tablet') {
           font-weight: 600;
           font-size: toRem(24);
           line-height: toRem(24);
@@ -51,20 +57,19 @@
         text-align: center;
         color: rgba(53, 53, 53, 0.6);
 
-        @media screen and (max-width: 765px) {
+        @include media('<=tablet') {
           font-weight: 400;
           font-size: toRem(16);
           line-height: toRem(15);
         }
-        
       }
 
       &__wrapper {
         width: 100%;
         margin-top: toRem(18.49);
-        @media screen and (max-width: 765px) {
+
+        @include media('<=tablet') {
           width: 100%;
-          border: 1px solid green ;
         }
 
         display: flex;
@@ -81,9 +86,9 @@
           justify-content: space-between;
           flex-wrap: wrap;
 
-          @media screen and (max-width: 765px) {
+          @include media('<=tablet') {
             display: grid;
-            gap: 1em;
+            gap: toRem(34);
             grid-template-columns: 1fr 1fr;
             grid-template-rows: auto auto;
           }

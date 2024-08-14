@@ -13,6 +13,10 @@
   margin-bottom: toRem(16);
   z-index: 5;
   position: relative;
+
+  @include media('<=tablet') {
+    padding: toRem(12) toRem(16);
+  }
 }
 
 .accordion-header {
