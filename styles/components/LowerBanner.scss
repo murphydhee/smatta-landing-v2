@@ -10,6 +10,11 @@
   padding: 4em;
   width: 100%;
 
+  @include media('<=phone-tab') {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
   // @include media('<=tablet') {
   //   padding-left: 1rem;
   //   padding-right: 1rem;
@@ -25,6 +30,10 @@
       font-size: toRem(30);
       line-height: toRem(40);
     }
+
+    @include media('<=phone-tab') {
+      font-size: toRem(25);
+    }
   }
   &__sub__text {
     font-weight: 400;
@@ -37,6 +46,10 @@
       font-size: toRem(20);
       line-height: toRem(28);
     }
+
+    @include media('<=phone-tab') {
+      font-size: toRem(16);
+    }
   }
 }
 .button__text {
@@ -45,6 +58,10 @@
   line-height: toRem(28.66);
   color: #e93223;
   cursor: pointer;
+
+  @include media('<=phone-tab') {
+    font-size: toRem(18);
+  }
 }
 
 .lower__banner__button {
@@ -58,6 +75,10 @@
   border-radius: toRem(8);
   gap: toRem(5);
   cursor: pointer;
+
+  @include media('<=phone-tab') {
+    padding: 0.7em;
+  }
 }
 
 .lower__banner__button__arrow {

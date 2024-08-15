@@ -5,6 +5,10 @@
 
   @include media('<=tablet') {
     padding-bottom: toRem(120);
+
+    @include media('<=phone-tab') {
+      padding-bottom: toRem(50);
+    }
   }
 
   &__box {
@@ -28,12 +32,28 @@
       padding-bottom: toRem(34);
     }
 
+    @include media('<=phone-tab') {
+      border-radius: toRem(8);
+    }
+
     &__rRect {
       width: toRem(158);
       height: toRem(270);
       position: absolute;
       top: toRem(96);
       right: toRem(75);
+
+      @include media('<=tablet') {
+        width: toRem(75);
+        height: toRem(135);
+        top: toRem(45);
+        right: toRem(35);
+      }
+
+      @include media('<=phone-tab') {
+        width: toRem(35);
+        height: toRem(63);
+      }
     }
 
     &__bottomIcon {
@@ -42,6 +62,18 @@
       position: absolute;
       bottom: toRem(24);
       right: 0;
+
+      @include media('<=tablet') {
+        width: toRem(225);
+        height: toRem(113);
+        bottom: toRem(12);
+        right: toRem(0);
+      }
+
+      @include media('<=phone-tab') {
+        width: toRem(112.5);
+        height: toRem(46.5);
+      }
     }
 
     &__ellipse {
@@ -51,6 +83,10 @@
       top: toRem(125);
       right: toRem(100);
       z-index: 2;
+
+      @include media('<=tablet') {
+        display: none;
+      }
     }
 
     &__ellipseBottom {
@@ -60,6 +96,10 @@
       bottom: toRem(85);
       right: toRem(216);
       z-index: 2;
+
+      @include media('<=tablet') {
+        display: none;
+      }
     }
 
     &__heading {
@@ -73,6 +113,11 @@
         font-weight: 400;
         line-height: toRem(48);
         margin-bottom: toRem(7);
+      }
+
+      @include media('<=phone-tab') {
+        font-size: toRem(20);
+        line-height: toRem(20);
       }
     }
 
@@ -88,6 +133,10 @@
         font-weight: 600;
         line-height: toRem(18.54);
         text-align: left;
+      }
+
+      @include media('<=phone-tab') {
+        font-size: toRem(23);
       }
     }
   }

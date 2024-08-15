@@ -4,6 +4,10 @@
   padding: toRem(45);
   padding-bottom: toRem(89.5);
 
+  @include media('<=phone-tab') {
+    padding-bottom: toRem(50);
+  }
+
   &__box {
     width: 100%;
     height: toRem(680.39);
@@ -17,6 +21,10 @@
       height: toRem(450);
       padding-top: toRem(48);
       padding-inline: toRem(17);
+    }
+
+    @include media('<=phone-tab') {
+      height: toRem(420);
     }
 
     &__inner {
@@ -56,11 +64,18 @@
         letter-spacing: 0.01em;
         text-align: center;
         color: rgba(53, 53, 53, 0.6);
+        width: 50%;
+        margin: 0 auto;
 
         @include media('<=tablet') {
           font-weight: 400;
           font-size: toRem(16);
           line-height: toRem(15);
+          width: 70%;
+        }
+
+        @include media('<=phone-tab') {
+          width: 90%;
         }
       }
 
@@ -78,6 +93,10 @@
         &__rectangle {
           height: auto;
           width: 100%;
+
+          @include media('<=tablet') {
+            height: toRem(6);
+          }
         }
 
         &__bottom {
@@ -91,6 +110,10 @@
             gap: toRem(34);
             grid-template-columns: 1fr 1fr;
             grid-template-rows: auto auto;
+
+            // @include media('<=phone-tab') {
+            //   gap: toRem();
+            // }
           }
 
           &__card {
@@ -102,9 +125,19 @@
             align-items: center;
             gap: toRem(7.82);
 
+            @include media('<=phone-tab') {
+              width: toRem(134);
+              height: toRem(20);
+            }
+
             &__icon {
               width: toRem(63.54);
               height: toRem(52.79);
+
+              @include media('<=phone-tab') {
+                width: toRem(27.43);
+                height: toRem(22.79);
+              }
             }
 
             &__text {
@@ -112,6 +145,11 @@
               font-size: toRem(15.64);
               line-height: toRem(19.71);
               color: #222222;
+
+              @include media('<=phone-tab') {
+                font-size: toRem(8);
+                line-height: toRem(10.08);
+              }
             }
           }
         }

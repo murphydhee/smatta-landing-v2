@@ -4,15 +4,15 @@
   display: flex;
   overflow: hidden;
 
-  @media screen and (max-width: 765px) {
-    width: 100%;
-  }
-
   &__slide {
     display: flex;
     align-items: center;
     white-space: nowrap;
     gap: toRem(100);
+
+    @include media('<=phone-tab') {
+      gap: toRem(70);
+    }
 
     &__image {
       &--1 {

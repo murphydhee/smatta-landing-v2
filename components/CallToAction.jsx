@@ -68,7 +68,7 @@ const CallToAction = () => {
           extensions={{ AutoScroll }}
           options={{
             type: 'loop',
-            gap: '1.5rem',
+            gap: isMobile ? '0rem' : '1.5rem',
             perPage: perPageValue,
             arrows: false,
             pagination: false,

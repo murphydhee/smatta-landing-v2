@@ -56,10 +56,8 @@ const Features = () => {
           <h2 className="features__main__text">Our features</h2>
           <p className="features__sub__text">
             With intuitive features like Team Formation, Team Building, Project
-            <br />
             Management, and Team Chemistry, you can ensure that every project
-            runs <br />
-            smoothly from start to finish.
+            runs smoothly from start to finish.
           </p>
         </div>
         {/* Features Cards - Desktop */}
@@ -78,8 +76,8 @@ const Features = () => {
                 <div className="feature__card__text__section">
                   <h3 className="feature__card__main__text">Team Formation</h3>
                   <p className="feature__card__sub__text">
-                    Effortlessly craft winning team structures <br /> that
-                    improve your brand’s overall <br /> experience.
+                    Effortlessly craft winning team structures that improve your
+                    brand’s overall experience.
                   </p>
                 </div>
               </div>
@@ -95,8 +93,8 @@ const Features = () => {
                 <div className="feature__card__text__section">
                   <h3 className="feature__card__main__text">Team Building</h3>
                   <p className="feature__card__sub__text">
-                    Easily create, select, and manage high- <br /> performing
-                    teams with Colonees AI.
+                    Easily create, select, and manage high performing teams with
+                    Colonees AI.
                   </p>
                 </div>
               </div>
@@ -117,9 +115,9 @@ const Features = () => {
                     Team Chemistry Calculator
                   </h3>
                   <p className="feature__card__sub__text">
-                    Go deeper into team dynamics by <br /> analyzing chemistry,
-                    performance, and <br /> success with our advanced team
-                    chemistry <br /> calculator.
+                    Go deeper into team dynamics by analyzing chemistry,
+                    performance, and success with our advanced team chemistry
+                    calculator.
                   </p>
                 </div>
               </div>
@@ -137,8 +135,8 @@ const Features = () => {
                     Project Management
                   </h3>
                   <p className="feature__card__sub__text">
-                    Access a comprehensive suite of tools, <br /> including
-                    project management, to <br /> enhance business efficiency.
+                    Access a comprehensive suite of tools, including project
+                    management, to enhance business efficiency.
                   </p>
                 </div>
               </div>

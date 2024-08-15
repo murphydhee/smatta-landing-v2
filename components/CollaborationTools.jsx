@@ -18,12 +18,10 @@ const CollaborationTools = () => {
             src={collab}
             alt="collab image"
           />
-          <p className="cTools__box__inner__heading">
-            Collaboration Tools
-          </p>
-          <p className="cTools__box__inner__text" >
-            Effortlessly create, assign, build and onboard teams to <br />{' '}
-            assist your projects on schedule.
+          <p className="cTools__box__inner__heading">Collaboration Tools</p>
+          <p className="cTools__box__inner__text">
+            Effortlessly create, assign, build and onboard teams to assist your
+            projects on schedule.
           </p>
           <div className="cTools__box__inner__wrapper">
             <Image

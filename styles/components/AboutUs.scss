@@ -2,10 +2,15 @@
 
 .aboutUs {
   padding-top: toRem(110);
-  padding-bottom: toRem(175.19);
+  padding-bottom: toRem(110);
 
   @include media('<=tablet') {
-    padding-bottom: toRem(120);
+    padding-bottom: toRem(100);
+  }
+
+  @include media('<=phone-tab') {
+    padding-top: toRem(50);
+    padding-bottom: toRem(32);
   }
 
   &__top {
@@ -32,6 +37,11 @@
         line-height: toRem(35.02);
         text-align: center;
       }
+
+      @include media('<=phone-tab') {
+        width: 70%;
+        margin: 0 auto;
+      }
     }
 
     &__textBox {
@@ -47,6 +57,10 @@
           font-size: toRem(16);
           line-height: toRem(20.16);
         }
+
+        @include media('<=phone-tab') {
+          padding-top: toRem(20);
+        }
       }
     }
   }
@@ -61,6 +75,10 @@
       justify-content: center;
     }
 
+    @include media('<=phone-tab') {
+      padding-top: toRem(57);
+    }
+
     &__image {
       width: 100%;
       height: toRem(287.47);
@@ -71,6 +89,10 @@
       @include media('<=tablet') {
         justify-content: center;
       }
+
+      @include media('<=phone-tab') {
+        height: fit-content;
+      }
     }
   }
 
@@ -78,6 +100,10 @@
     margin-top: toRem(110);
     @include media('<=tablet') {
       margin-top: toRem(50);
+    }
+
+    @include media('<=phone-tab') {
+      margin-top: toRem(24);
     }
     &__button {
       margin: 0 auto;
@@ -95,16 +121,34 @@
       gap: toRem(11.23);
       cursor: pointer;
 
+      @include media('<=phone-tab') {
+        width: toRem(114);
+        height: toRem(37.5);
+        gap: toRem(7.5);
+        border-radius: toRem(6);
+      }
+
       &__text {
         font-weight: 600;
         font-size: toRem(26.94);
         line-height: toRem(37.89);
         color: $col-white;
+
+        @include media('<=phone-tab') {
+          font-size: toRem(12);
+          font-weight: 700;
+          line-height: toRem(16.88);
+        }
       }
 
       &__arrow {
         width: toRem(31.43);
         height: toRem(31.43);
+
+        @include media('<=phone-tab') {
+          width: toRem(12);
+          height: toRem(12);
+        }
       }
     }
   }

@@ -8,17 +8,29 @@
   flex-direction: column;
   gap: toRem(41);
 
+  @include media('<=phone-tab') {
+    min-height: toRem(100.47);
+  }
+
   p {
     font-weight: 400;
     font-size: toRem(24);
     line-height: toRem(30.24);
     text-align: center;
     color: #7b7979;
+
+    @include media('<=phone-tab') {
+      display: none;
+    }
   }
 
   padding: toRem(34) toRem(56);
 
   @include media('<=tablet') {
     width: 100%;
+  }
+
+  @include media('<=phone-tab') {
+    padding: toRem(20) toRem(0);
   }
 }

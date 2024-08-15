@@ -1,17 +1,24 @@
-@use "/styles/main.scss" as *;
+@use '/styles/main.scss' as *;
 
 .video__layout {
   display: flex;
   padding: 2em;
-  min-height: 100vh;
+  min-height: fit-content;
   flex-direction: column;
   align-items: center;
   gap: 2em;
   padding-top: 0;
   padding-bottom: 0;
-  @media screen and (max-width: 765px) {
+
+  @include media('<=tablet') {
     width: 100%;
     padding: 2em;
+  }
+
+  @include media('<=phone-tab') {
+    width: 100%;
+    padding: 1em;
+    min-height: fit-content;
   }
 
   &__header__text {
@@ -27,10 +34,17 @@
     text-align: center;
     color: #000000;
 
-    @media screen and (max-width: 765px) {
+    @include media('<=tablet') {
       font-weight: 400;
       font-size: toRem(36);
       line-height: toRem(35);
+    }
+
+    @include media('<=phone-tab') {
+      font-size: toRem(34);
+      font-weight: 600;
+      line-height: toRem(35.02);
+      width: 80%;
     }
   }
 }

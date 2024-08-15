@@ -17,6 +17,10 @@
   @include media('<=tablet') {
     padding: toRem(12) toRem(16);
   }
+
+  @include media('<=phone-tab') {
+    padding: toRem(8) toRem(2);
+  }
 }
 
 .accordion-header {
@@ -24,23 +28,39 @@
   justify-content: space-between;
   padding: 1rem;
   cursor: pointer;
+  align-items: center;
 
   p {
     font-size: toRem(20);
     font-weight: 400;
     line-height: toRem(25.2);
     color: #222222;
+
+    @include media('<=phone-tab') {
+      font-size: toRem(16);
+      line-height: toRem(18);
+    }
   }
 }
 
 .accordion-content {
   padding: 1rem;
 
+  @include media('<=phone-tab') {
+    padding: 1rem;
+    padding-top: 0;
+  }
+
   p {
     font-size: toRem(16);
     font-weight: 400;
     line-height: toRem(24);
     color: #4e4e4e;
+
+    @include media('<=phone-tab') {
+      font-size: toRem(14);
+      line-height: toRem(14.42);
+    }
   }
 }
 
@@ -50,6 +70,11 @@
   img {
     width: toRem(24);
     height: toRem(24);
+
+    @include media('<=phone-tab') {
+      width: toRem(20);
+      height: toRem(20);
+    }
   }
 }
 

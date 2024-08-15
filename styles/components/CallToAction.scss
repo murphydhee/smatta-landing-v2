@@ -2,6 +2,14 @@
 
 .cta {
   padding-bottom: toRem(145);
+
+  @include media('<=tablet') {
+    padding-bottom: toRem(100);
+  }
+
+  @include media('<=phone-tab') {
+    padding-bottom: toRem(48);
+  }
   &__top {
     display: flex;
     justify-content: space-between;
@@ -15,12 +23,22 @@
       padding-right: toRem(23);
     }
 
+    @include media('<=phone-tab') {
+      padding-bottom: toRem(39);
+    }
+
     &__arrow {
       width: toRem(67);
       height: toRem(67);
 
       margin-top: toRem(71);
       cursor: pointer;
+
+      @include media('<=phone-tab') {
+        width: toRem(33);
+        height: toRem(33);
+        margin-top: toRem(89);
+      }
     }
 
     &__mid {
@@ -33,6 +51,10 @@
 
       @include media('<=tablet') {
         height: 100%;
+      }
+
+      @include media('<=phone-tab') {
+        gap: toRem(20);
       }
 
       &__heading {
@@ -64,6 +86,10 @@
           width: 70%;
           margin: 0 auto;
         }
+
+        @include media('<=phone-tab') {
+          width: 85%;
+        }
       }
 
       &__button {
@@ -87,6 +113,12 @@
       height: toRem(409.95);
       object-fit: cover;
       border-radius: toRem(28.34);
+
+      @include media('<=phone-tab') {
+        width: toRem(179);
+        height: toRem(217);
+        border-radius: toRem(15);
+      }
     }
   }
 }
