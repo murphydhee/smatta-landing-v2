@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import "@/styles/components/Video.scss";
 
 const Video = () => {
@@ -21,8 +21,12 @@ const Video = () => {
         </div>
         {/*VIDEO CARD*/}
         <div>
-          <video controls preload="" className="video__card">
-            <source src="@/public/videos/col-vid.mp4" type="video/mp4" />
+          <video controls preload="auto" className="video__card" id="vid-col">
+            <source
+              src="https://colonees.nyc3.digitaloceanspaces.com/media/video/col-vid.ca20a00bda427e7b5953.mp4"
+              type="video/mp4"
+              width="100%"
+            />
             Your browser does not support the video tag.
           </video>
         </div>
