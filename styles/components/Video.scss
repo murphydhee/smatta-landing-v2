@@ -17,7 +17,9 @@
 
   @include media('<=phone-tab') {
     width: 100%;
-    padding: 1em;
+    padding: 0.8em;
+    padding-left: toRem(5);
+    padding-right: toRem(5);
     min-height: fit-content;
   }
 

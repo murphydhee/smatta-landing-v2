@@ -10,19 +10,16 @@
 
 .header {
   position: fixed;
-  z-index: 10;
+  z-index: 50;
   top: 0;
   left: 0;
   right: 0;
-
   background-color: $col-white;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
   box-sizing: border-box;
   height: toRem(101);
-
   padding: toRem(30) toRem(52);
 
   @include media('<=phone-tab') {
@@ -59,11 +56,9 @@
   &__button {
     outline: none;
     border: none;
-
     width: toRem(106);
     height: toRem(40);
     background-color: $col-red;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -86,5 +81,84 @@
       width: toRem(14);
       height: toRem(14);
     }
+  }
+
+  &__menu-icon {
+    display: none;
+    cursor: pointer;
+
+    @include media('<=phone-tab') {
+      display: block;
+      width: max-content;
+      height: max-content;
+    }
+
+    &__svg {
+      width: toRem(25);
+      height: toRem(25);
+
+      &--lg {
+        width: toRem(30);
+        height: toRem(30);
+      }
+    }
+  }
+}
+
+.mobile-menu {
+  display: none;
+
+  @include media('<=phone-tab') {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    height: 100%;
+    background-color: $col-white;
+    z-index: 20;
+    padding: toRem(33);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: right 0.3s ease;
+    padding-top: toRem(145);
+  }
+
+  &__text {
+    color: $col-black;
+    font-weight: 700;
+    font-size: toRem(16);
+    line-height: toRem(22.5);
+    margin-bottom: toRem(20);
+  }
+
+  &__button {
+    outline: none;
+    border: none;
+    width: toRem(115);
+    height: toRem(40);
+    background-color: $col-red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: toRem(8);
+    cursor: pointer;
+
+    &__text {
+      font-weight: 600;
+      font-size: toRem(12);
+      line-height: toRem(16.88);
+      color: $col-white;
+    }
+
+    &__arrow {
+      width: toRem(14);
+      height: toRem(14);
+      margin-left: toRem(8);
+    }
+  }
+
+  &.open {
+    right: 0;
   }
 }

@@ -19,36 +19,66 @@
         width: toRem(141.5);
         height: toRem(44.43);
         opacity: 0.5;
+
+        @include media('<=phone-tab') {
+          width: toRem(106.125);
+          height: toRem(33.3225);
+        }
       }
 
       &--2 {
         width: toRem(113.48);
         height: toRem(56.74);
         opacity: 0.5;
+
+        @include media('<=phone-tab') {
+          width: toRem(85.11);
+          height: toRem(42.555);
+        }
       }
 
       &--3 {
         width: toRem(129.84);
         height: toRem(58.55);
         opacity: 0.5;
+
+        @include media('<=phone-tab') {
+          width: toRem(97.38);
+          height: toRem(43.9125);
+        }
       }
 
       &--4 {
         width: toRem(236.13);
         height: toRem(69.1);
         opacity: 0.6;
+
+        @include media('<=phone-tab') {
+          width: toRem(177.0975);
+          height: toRem(51.825);
+        }
       }
 
       &--5 {
         width: toRem(76.9);
         height: toRem(101.65);
         opacity: 0.5;
+
+        @include media('<=phone-tab') {
+          width: toRem(57.675);
+          height: toRem(76.2375);
+        }
       }
 
       &--6 {
         width: toRem(216.56);
         height: toRem(57.24);
         opacity: 0.5;
+
+        @include media('<=phone-tab') {
+          width: toRem(162.42);
+          height: toRem(42.93);
+        }
       }
     }
   }
