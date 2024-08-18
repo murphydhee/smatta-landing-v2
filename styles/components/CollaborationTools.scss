@@ -5,6 +5,8 @@
   padding-bottom: toRem(89.5);
 
   @include media('<=phone-tab') {
+    padding-left: toRem(21);
+    padding-right: toRem(21);
     padding-bottom: toRem(50);
   }
 
@@ -40,6 +42,12 @@
         width: toRem(214.09);
         height: toRem(69.06);
         margin: 0 auto;
+        object-fit: cover;
+
+        @include media('<=phone-tab') {
+          width: toRem(156.62);
+          height: toRem(46.31);
+        }
       }
 
       &__heading {

@@ -13,6 +13,8 @@
 
   @include media('<=phone-tab') {
     padding-top: toRem(33);
+    padding-left: toRem(5);
+    padding-right: toRem(5);
   }
 
   &__text__section {
