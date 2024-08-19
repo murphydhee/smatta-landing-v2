@@ -17,9 +17,9 @@
   align-items: flex-start;
   gap: toRem(21);
 
-  @include media('<=phone-tab') {
-    gap: toRem(8);
-  }
+  //   @include media('<=phone-tab') {
+  //     gap: toRem(8);
+  //   }
 
   &__text {
     font-family: var(--font-outfit);
@@ -29,6 +29,10 @@
     line-height: toRem(19.69);
     width: toRem(286);
     height: toRem(56);
+
+    @include media('<=phone-tab') {
+      width: 100%;
+    }
   }
 }
 

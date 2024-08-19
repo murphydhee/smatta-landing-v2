@@ -75,6 +75,10 @@
         flex-direction: column;
         gap: toRem(20);
       }
+
+      @include media('<=phone-tab') {
+        align-items: flex-start;
+      }
     }
   }
 
@@ -101,6 +105,10 @@
       line-height: toRem(19.69);
       color: #ffffff;
       text-align: center;
+
+      @include media('<=phone-tab') {
+        width: 100%;
+      }
     }
   }
 }
