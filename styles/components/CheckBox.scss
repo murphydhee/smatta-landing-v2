@@ -12,7 +12,14 @@
 }
 
 .checkboxWrapper__label {
-  @include flex(flex-start, flex-start, toRem(21));
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: toRem(21);
+
+  @include media('<=phone-tab') {
+    gap: toRem(8);
+  }
 
   &__text {
     font-family: var(--font-outfit);

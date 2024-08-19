@@ -70,14 +70,36 @@ const Header = () => {
         <p className="mobile-menu__text">Business</p>
         <p className="mobile-menu__text">Talent</p>
 
-        <button className="mobile-menu__button">
-          <p className="mobile-menu__button__text">Join Waitlist</p>
-          <Image
-            className="mobile-menu__button__arrow"
-            src={arrowDown}
-            alt="arrow down"
-          />
-        </button>
+        <Popover.Root>
+          <Popover.Trigger>
+            <button className="mobile-menu__button">
+              <p className="mobile-menu__button__text">Join Waitlist</p>
+              <Image
+                className="mobile-menu__button__arrow"
+                src={arrowDown}
+                alt="arrow down"
+              />
+            </button>
+          </Popover.Trigger>
+          <Popover.Content>
+            <div className="header__popover">
+              <Modal.Open opens="businessWaitlist">
+                <div className="header__popover__inner">
+                  <p className="header__popover__inner__text header__popover__inner__text--first">
+                    Join as a business
+                  </p>
+                </div>
+              </Modal.Open>
+              <Modal.Open opens="talentWaitlist">
+                <div className="header__popover__inner">
+                  <p className="header__popover__inner__text">
+                    Join as a talent
+                  </p>
+                </div>
+              </Modal.Open>
+            </div>
+          </Popover.Content>
+        </Popover.Root>
       </div>
       <Modal.Window name="businessWaitlist">
         <BusinessWaitlistModal />

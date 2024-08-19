@@ -67,7 +67,7 @@
     cursor: pointer;
 
     @include media('<=phone-tab') {
-      display: none;
+      margin-left: 30%;
     }
 
     &__text {
@@ -90,7 +90,7 @@
     box-shadow: toRem(25.75) toRem(25.75) toRem(64.38) toRem(0) #0000001a;
     border-radius: toRem(12.88);
     position: relative;
-    z-index: 9999 !important;
+    z-index: 100;
     padding: toRem(18) toRem(29);
 
     &__inner {

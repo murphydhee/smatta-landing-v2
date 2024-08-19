@@ -26,11 +26,11 @@
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%) scale(0.7);
-    min-width: 70%;
-    min-height: toRem(569);
+    width: 70%;
+    height: toRem(569);
     background-color: #f6f6f6;
     box-shadow: 0 2.4rem 3.2rem rgba(0, 0, 0, 0.12);
-    padding: toRem(50) toRem(162);
+    padding: toRem(50) toRem(157);
     transition:
       transform 0.7s cubic-bezier(0.68, -0.55, 0.27, 1.55),
       opacity 0.5s;
@@ -38,6 +38,12 @@
 
     @include media('<=tablet') {
       width: 80%;
+      height: 80%;
+      padding: 3.2rem 1.5rem;
+      overflow-y: scroll;
+    }
+
+    @include media('<=phone-tab') {
       padding: 3.2rem 1.5rem;
     }
 
@@ -59,10 +65,27 @@
       cursor: pointer;
       right: toRem(98);
 
+      @include media('<=tablet') {
+        top: toRem(35);
+        right: toRem(35);
+        cursor: pointer;
+      }
+
+      @include media('<=phone-tab') {
+        top: toRem(15);
+        right: toRem(25);
+        cursor: pointer;
+      }
+
       & svg {
         width: toRem(34);
         height: toRem(34);
         color: rgba(0, 0, 0, 1);
+
+        @include media('<=phone-tab') {
+          width: toRem(25);
+          height: toRem(25);
+        }
       }
     }
   }

@@ -27,6 +27,10 @@
     outline: none;
     font-family: var(--font-outfit);
 
+    @include media('<=phone-tab') {
+      width: 100%;
+    }
+
     &::placeholder {
       font-weight: 400;
       font-size: toRem(16);

@@ -2,6 +2,7 @@
 
 .wModal {
   position: relative;
+
   &__heading {
     font-weight: 600;
     font-size: toRem(48);
@@ -12,6 +13,10 @@
     span {
       color: #e93223;
     }
+
+    @include media('<=phone-tab') {
+      font-size: toRem(34);
+    }
   }
 
   &__icon {
@@ -19,6 +24,15 @@
     height: toRem(15);
     position: absolute;
     right: toRem(175);
+
+    @include media('<=tablet') {
+      right: toRem(105);
+    }
+
+    @include media('<=phone-tab') {
+      width: toRem(100);
+      right: toRem(30);
+    }
   }
 
   &__box {
@@ -38,12 +52,29 @@
       font-size: toRem(24);
       line-height: toRem(33.75);
       color: #000000;
+
+      @include media('<=tablet') {
+        width: 80%;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      @include media('<=phone-tab') {
+        width: 80%;
+        font-size: toRem(20);
+        line-height: toRem(25);
+      }
     }
 
     &__wrapper {
       display: flex;
       align-items: center;
       justify-content: space-between;
+
+      @include media('<=tablet') {
+        flex-direction: column;
+        gap: toRem(20);
+      }
     }
   }
 
@@ -51,6 +82,10 @@
     display: flex;
     align-items: center;
     gap: toRem(39);
+
+    @include media('<=tablet') {
+      flex-direction: column;
+    }
 
     &__button {
       width: toRem(322);
