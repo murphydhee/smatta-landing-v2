@@ -83,6 +83,31 @@
     }
   }
 
+  &__popover {
+    width: toRem(180.25);
+    height: toRem(103);
+    background-color: #ffffff;
+    box-shadow: toRem(25.75) toRem(25.75) toRem(64.38) toRem(0) #0000001a;
+    border-radius: toRem(12.88);
+    position: relative;
+    z-index: 9999 !important;
+    padding: toRem(18) toRem(29);
+
+    &__inner {
+      cursor: pointer;
+      &__text {
+        font-weight: 400;
+        font-size: toRem(15.45);
+        line-height: toRem(21.73);
+        color: #000000;
+
+        &--first {
+          margin-bottom: toRem(25);
+        }
+      }
+    }
+  }
+
   &__menu-icon {
     display: none;
     cursor: pointer;

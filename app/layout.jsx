@@ -2,6 +2,7 @@ import { Outfit } from 'next/font/google';
 import '@/styles/main.scss';
 import 'splitting/dist/splitting.css';
 import 'splitting/dist/splitting-cells.css';
+import { Theme } from '@radix-ui/themes';
 
 const outfit = Outfit({
   subsets: ['latin'],
@@ -20,7 +21,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${outfit.variable} font-sans`}>
       <body>
-        <main>{children}</main>
+        <Theme>
+          <main>{children}</main>
+        </Theme>
       </body>
     </html>
   );
