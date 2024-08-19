@@ -14,6 +14,7 @@ import CallToAction from '@/components/CallToAction';
 import LogoMarquee from '@/components/LogoMarquee';
 import React, { useEffect } from 'react';
 import Faq from '@/components/Faq';
+import Testimonial from '@/components/Testimonial';
 
 const HomePage = () => {
   useEffect(() => {
@@ -31,6 +32,7 @@ const HomePage = () => {
       <Features />
       <CollaborationTools />
       <CallToAction />
+      <Testimonial />
       <Faq />
       <LowerBanner />
       <Footer />
