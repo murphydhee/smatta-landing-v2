@@ -16,6 +16,11 @@
     gap: 2em;
     padding: 2em;
   }
+
+  @include media('<=phone-tab') {
+    padding-top: toRem(52);
+    padding-bottom: toRem(78);
+  }
 }
 
 .social__layout {

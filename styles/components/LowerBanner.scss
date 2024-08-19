@@ -25,10 +25,13 @@
     line-height: toRem(60.48);
     text-align: center;
     color: #ffffff;
+    width: 80%;
+    margin: 0 auto;
 
     @include media('<=tablet') {
       font-size: toRem(30);
       line-height: toRem(40);
+      width: 100%;
     }
 
     @include media('<=phone-tab') {
@@ -41,10 +44,13 @@
     line-height: toRem(28);
     text-align: center;
     color: #ffffff;
+    width: 80%;
+    margin: 0 auto;
 
     @include media('<=tablet') {
       font-size: toRem(20);
       line-height: toRem(28);
+      width: 100%;
     }
 
     @include media('<=phone-tab') {

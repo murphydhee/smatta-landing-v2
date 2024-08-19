@@ -7,13 +7,11 @@ const LowerBanner = () => {
   return (
     <div className="lower__banner__layout">
       <h3 className="lower__banner__layout__main__text">
-        Ready to get connected with either Business or Talents on Colonees AI
-        with ease?
+        Ready to get started as a business or talent on Colonees?
       </h3>
       <h3 className="lower__banner__layout__sub__text">
-        Our AI will enable organisations of all sizes to build and manage highly
-        efficients teams. Start with a 14 days trial today, no credit card
-        required.
+        Colonees AI equips organizations of all sizes to build and manage highly
+        efficient teams. <br /> Click below to get started.
       </h3>
       <button className="lower__banner__button">
         <p className="button__text">Join Our Waitlist</p>
