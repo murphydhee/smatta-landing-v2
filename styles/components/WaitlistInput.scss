@@ -1,0 +1,38 @@
+@use '/styles/main.scss' as *;
+
+.wInput {
+  display: flex;
+  flex-direction: column;
+  gap: toRem(8);
+
+  &__heading {
+    font-weight: 500;
+    font-size: toRem(16);
+    line-height: toRem(22.5);
+    color: #000000;
+  }
+
+  &__input {
+    width: toRem(332);
+    height: toRem(53);
+    border-radius: toRem(5);
+    border: toRem(1) solid #cbd5e1;
+    padding: toRem(15);
+    box-sizing: border-box;
+
+    font-weight: 400;
+    font-size: toRem(16);
+    line-height: toRem(22.5);
+    color: #64748b;
+    outline: none;
+    font-family: var(--font-outfit);
+
+    &::placeholder {
+      font-weight: 400;
+      font-size: toRem(16);
+      line-height: toRem(22.5);
+      color: #64748b;
+      font-family: var(--font-outfit);
+    }
+  }
+}

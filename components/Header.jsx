@@ -6,6 +6,9 @@ import arrowDown from '@/assets/svgs/arrow-down.svg';
 import { RxHamburgerMenu } from 'react-icons/rx';
 import { IoCloseOutline } from 'react-icons/io5';
 import { Popover } from '@radix-ui/themes';
+import Modal from './Modal';
+import BusinessWaitlistModal from './BusinessWaitlistModal';
+import TalentWaitlistModal from './TalentWaitlistModal';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -15,7 +18,7 @@ const Header = () => {
   };
 
   return (
-    <>
+    <Modal>
       <div className="header__placeholder" />
       <div className="header">
         <Image src={logo} alt="colonees logo" className="header__logo" />
@@ -37,14 +40,20 @@ const Header = () => {
           </Popover.Trigger>
           <Popover.Content>
             <div className="header__popover">
-              <div className="header__popover__inner">
-                <p className="header__popover__inner__text header__popover__inner__text--first">
-                  Join as a business
-                </p>
-              </div>
-              <div className="header__popover__inner">
-                <p className="header__popover__inner__text">Join as a talent</p>
-              </div>
+              <Modal.Open opens="businessWaitlist">
+                <div className="header__popover__inner">
+                  <p className="header__popover__inner__text header__popover__inner__text--first">
+                    Join as a business
+                  </p>
+                </div>
+              </Modal.Open>
+              <Modal.Open opens="talentWaitlist">
+                <div className="header__popover__inner">
+                  <p className="header__popover__inner__text">
+                    Join as a talent
+                  </p>
+                </div>
+              </Modal.Open>
             </div>
           </Popover.Content>
         </Popover.Root>
@@ -70,7 +79,13 @@ const Header = () => {
           />
         </button>
       </div>
-    </>
+      <Modal.Window name="businessWaitlist">
+        <BusinessWaitlistModal />
+      </Modal.Window>
+      <Modal.Window name="talentWaitlist">
+        <TalentWaitlistModal />
+      </Modal.Window>
+    </Modal>
   );
 };
 
