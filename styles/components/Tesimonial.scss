@@ -1,0 +1,148 @@
+@use '/styles/main.scss' as *;
+
+.testimonial__layout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1em;
+
+  //@include media('<=tablet') {
+  //  width: 100%;
+  //  padding: 1em;
+  //}
+  //
+  //@include media('<=phone-tab') {
+  //  padding-top: toRem(33);
+  //}
+
+  &__text__section {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+}
+
+.testimonial__main__text {
+  font-weight: 600;
+  font-size: toRem(60);
+  line-height: toRem(96);
+  text-align: center;
+  color: #000000;
+
+  @include media('<=tablet') {
+    font-weight: 600;
+    font-size: toRem(24);
+    line-height: toRem(24.72);
+  }
+
+  @include media('<=phone-tab') {
+    font-weight: 600;
+    font-size: toRem(24);
+    line-height: toRem(24);
+  }
+}
+
+.testimonial__top {
+  &__arrow {
+    width: toRem(67);
+    height: toRem(67);
+
+    margin-top: toRem(71);
+    cursor: pointer;
+
+    @include media('<=phone-tab') {
+      display: none;
+    }
+    @include media('<=tablet') {
+      display: none;
+    }
+  }
+}
+
+.testimonial__content__layout {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  justify-content: space-between;
+  padding: 4em;
+  margin-top: 1.5em;
+}
+
+.testimonial__content__section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+  justify-content: center;
+  align-items: center;
+}
+
+.testimonial__header__text {
+  font-weight: 600;
+  font-size: toRem(24);
+  line-height: toRem(40);
+  text-align: center;
+
+  &__span {
+    font-weight: 600;
+    font-size: toRem(24);
+    line-height: toRem(40);
+    text-align: center;
+    color: #E93223;
+  }
+}
+
+.testimonial__sub__text {
+  font-weight: 400;
+  font-size: toRem(20);
+  line-height: toRem(25.2);
+  text-align: center;
+  color: #222222CC;
+}
+
+.testimonial__source {
+
+  &__layout {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+  }
+
+  &__text {
+    font-weight: 600;
+    font-size: toRem(20);
+    line-height: toRem(25.2);
+    color: #222222;
+  }
+
+  &__position {
+    font-weight: 400;
+    font-size: toRem(16);
+    line-height: toRem(30);
+    color: #222222;
+  }
+}
+
+.scroll__section {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  justify-content: center;
+  margin-top: 2em;
+}
+
+
+.active__scroll {
+  padding: 0.5em;
+  background-color: $col-red;
+  width: toRem(111);
+  border-radius: toRem(95.35);
+  cursor: pointer;
+}
+
+.inactive__scroll {
+  padding: 0.5em;
+  background-color: #ffe7e5;
+  width: toRem(61);
+  border-radius: toRem(95.35);
+  cursor: pointer;
+}
