@@ -49,7 +49,7 @@
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  gap: toRem(1.5em);
+  gap: toRem(1.5);
   width: 100%;
   align-items: center;
   margin-bottom: 1.4em;
@@ -103,6 +103,10 @@
   flex-direction: column;
   gap: 1.5em;
   min-width: toRem(353);
+
+  @include media('<=tablet') {
+    align-self: flex-start;
+  }
 }
 .column__three {
   display: flex;

@@ -1,18 +1,18 @@
-import React, { useState } from "react";
-import arrowLeft from "@/assets/svgs/arrow-left.svg";
-import arrowRight from "@/assets/svgs/arrow-right.svg";
-import aanu from "@/assets/svgs/aanu.svg";
-import seun from "@/assets/svgs/seun.svg";
-import udeme from "@/assets/svgs/udeme.svg";
-import Image from "next/image";
-import "@/styles/components/Testimonial.scss";
+import React, { useState } from 'react';
+import arrowLeft from '@/assets/svgs/arrow-left.svg';
+import arrowRight from '@/assets/svgs/arrow-right.svg';
+import aanu from '@/assets/images/aanu.webp';
+import seun from '@/assets/images/seun.webp';
+import udeme from '@/assets/images/udeme.webp';
+import Image from 'next/image';
+import '@/styles/components/Testimonial.scss';
 
 const testimonials = [
   {
     text: (
       <>
         <h3 className="testimonial__header__text">
-          {" "}
+          {' '}
           <span className="testimonial__header__text__span">Colonees</span> is a
           Must-Have for Global Teams.
         </h3>
@@ -42,8 +42,8 @@ const testimonials = [
     text: (
       <>
         <h3 className="testimonial__header__text">
-          Optimising Remote Teams Made Easy with{" "}
-          <span className="testimonial__header__text__span">Colonees</span>{" "}
+          Optimising Remote Teams Made Easy with{' '}
+          <span className="testimonial__header__text__span">Colonees</span>{' '}
         </h3>
         <h5 className="testimonial__sub__text">
           “Colonees AI has streamlined the process of finding the right talent
@@ -75,12 +75,12 @@ const testimonials = [
     text: (
       <>
         <h3 className="testimonial__header__text">
-          {" "}
+          {' '}
           <span className="testimonial__header__text__span">Colonees</span> AI
           is a Game-Changer for Team Efficiency.
         </h3>
         <h5 className="testimonial__sub__text">
-          We've seen a significant improvement in team efficiency and
+          We&apos;ve seen a significant improvement in team efficiency and
           collaboration, especially in our hybrid and remote setups. The
           intelligent team formation has allowed us to create well-balanced
           teams that hit the ground running.
@@ -145,14 +145,14 @@ const Testimonial = () => {
           </div>
 
           {/* Scroll Navigator */}
-          <div className="scroll__section">
+          <div className="scrolling__section">
             {testimonials.map((_, index) => (
               <div
                 key={index}
                 className={
                   index === currentTestimonial
-                    ? "active__scroll"
-                    : "inactive__scroll"
+                    ? 'active__scroll'
+                    : 'inactive__scroll'
                 }
                 onClick={() => handleScrollClick(index)}
               ></div>

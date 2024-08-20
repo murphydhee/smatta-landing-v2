@@ -50,10 +50,11 @@
     margin-top: toRem(71);
     cursor: pointer;
 
-    @include media('<=phone-tab') {
+    @include media('<=tablet') {
       display: none;
     }
-    @include media('<=tablet') {
+
+    @include media('<=phone-tab') {
       display: none;
     }
   }
@@ -66,6 +67,13 @@
   justify-content: space-between;
   padding: 4em;
   margin-top: 1.5em;
+
+  @include media('<=phone-tab') {
+    padding: 4em;
+    padding-left: toRem(20);
+    padding-right: toRem(20);
+    padding-top: 2em;
+  }
 }
 
 .testimonial__content__section {
@@ -74,6 +82,15 @@
   gap: 1.5em;
   justify-content: center;
   align-items: center;
+  height: toRem(240);
+
+  @include media('<=tablet') {
+    height: toRem(270);
+  }
+
+  @include media('<=phone-tab') {
+    height: toRem(400);
+  }
 }
 
 .testimonial__header__text {
@@ -87,7 +104,7 @@
     font-size: toRem(24);
     line-height: toRem(40);
     text-align: center;
-    color: #E93223;
+    color: #e93223;
   }
 }
 
@@ -96,15 +113,24 @@
   font-size: toRem(20);
   line-height: toRem(25.2);
   text-align: center;
-  color: #222222CC;
+  color: #222222cc;
+  width: 80%;
+
+  @include media('<=tablet') {
+    width: 100%;
+  }
 }
 
 .testimonial__source {
-
   &__layout {
     display: flex;
     flex-direction: row;
     gap: 1em;
+  }
+
+  &__image {
+    width: toRem(50);
+    height: toRem(50);
   }
 
   &__text {
@@ -122,14 +148,13 @@
   }
 }
 
-.scroll__section {
+.scrolling__section {
   display: flex;
   flex-direction: row;
   gap: 1em;
   justify-content: center;
   margin-top: 2em;
 }
-
 
 .active__scroll {
   padding: 0.5em;
