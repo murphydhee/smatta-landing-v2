@@ -45,6 +45,7 @@
 
     @include media('<=phone-tab') {
       padding: 3.2rem 1.5rem;
+      height: 85%;
       width: 90%;
     }
 
