@@ -119,6 +119,13 @@
   @include media('<=tablet') {
     width: 100%;
   }
+
+  @include media('<=phone-tab') {
+    font-size: toRem(16);
+    font-weight: 400;
+    line-height: toRem(24);
+    text-align: center;
+  }
 }
 
 .testimonial__source {
@@ -135,7 +142,7 @@
 
   &__text {
     font-weight: 600;
-    font-size: toRem(20);
+    font-size: toRem(19);
     line-height: toRem(25.2);
     color: #222222;
   }
