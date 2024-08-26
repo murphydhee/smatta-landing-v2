@@ -16,7 +16,7 @@
 
   @include media('<=phone-tab') {
     min-height: 80vh;
-    padding-top: 25%;
+    padding-top: 23%;
   }
 
   &__top {
@@ -165,7 +165,7 @@
 
     @include media('<=phone-tab') {
       width: toRem(278.89);
-      height: auto;
+      height: toRem(220);
     }
   }
 }
