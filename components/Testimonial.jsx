@@ -127,7 +127,7 @@ const Testimonial = () => {
     <section>
       {/* Testimonial Header Text */}
       <div>
-        <h1 className="testimonial__main__text">Teams Loves Colonees</h1>
+        <h1 className="testimonial__main__text">Teams Love Colonees</h1>
       </div>
       <div className="testimonial__content__layout">
         {/* Left Arrow Icon */}

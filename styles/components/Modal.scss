@@ -27,7 +27,7 @@
     left: 50%;
     transform: translate(-50%, -50%) scale(0.7);
     width: 70%;
-    height: toRem(569);
+    height: toRem(620);
     background-color: #f6f6f6;
     box-shadow: 0 2.4rem 3.2rem rgba(0, 0, 0, 0.12);
     padding: toRem(50) toRem(157);
@@ -35,23 +35,29 @@
       transform 0.7s cubic-bezier(0.68, -0.55, 0.27, 1.55),
       opacity 0.5s;
     opacity: 0;
+    // overflow-y: scroll;
 
     @include media('<=tablet') {
       width: 80%;
-      height: 80%;
+      height: toRem(569);
       padding: 3.2rem 1.5rem;
-      overflow-y: scroll;
+      // overflow-y: scroll;
     }
 
     @include media('<=phone-tab') {
       padding: 3.2rem 1.5rem;
       height: 90%;
       width: 90%;
+      overflow-y: scroll;
     }
 
     &--visible {
       transform: translate(-50%, -50%) scale(1);
       opacity: 1;
+
+      &__noPadding {
+        padding: 0;
+      }
     }
 
     &__button {
@@ -66,6 +72,7 @@
       top: toRem(65);
       cursor: pointer;
       right: toRem(98);
+      z-index: 20;
 
       @include media('<=tablet') {
         top: toRem(35);

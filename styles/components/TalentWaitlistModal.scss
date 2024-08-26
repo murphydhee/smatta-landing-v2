@@ -3,6 +3,171 @@
 .wModal {
   position: relative;
 
+  &--waitlist {
+    min-width: 100%;
+    min-height: toRem(620);
+    display: flex;
+    position: relative;
+
+    @include media('<=tablet') {
+      min-height: toRem(569);
+    }
+
+    @include media('<=phone-tab') {
+      flex-direction: column;
+    }
+  }
+
+  &__waitLeft {
+    min-width: 50%;
+    min-height: 100%;
+    padding: toRem(77) toRem(64);
+    // padding-bottom: toRem(30);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    @include media('<=tablet') {
+      padding: toRem(77) toRem(30);
+      padding-bottom: toRem(40);
+    }
+
+    @include media('<=phone-tab') {
+      padding: toRem(23) toRem(15);
+      padding-bottom: toRem(54);
+    }
+
+    &__logo {
+      width: toRem(120.94);
+      height: toRem(32.98);
+
+      @include media('<=phone-tab') {
+        width: toRem(109.88);
+        height: toRem(29.96);
+      }
+    }
+
+    &__mid {
+      display: flex;
+      flex-direction: column;
+      gap: toRem(12);
+
+      @include media('<=phone-tab') {
+        gap: toRem(10);
+      }
+      &__heading {
+        font-size: toRem(30);
+        font-weight: 600;
+        line-height: toRem(51.81);
+        text-align: left;
+        color: #000000;
+        width: 95%;
+
+        @include media('<=tablet') {
+          font-size: toRem(20);
+          line-height: toRem(35);
+          width: 100%;
+        }
+
+        @include media('<=phone-tab') {
+          font-size: toRem(34);
+          line-height: toRem(47.81);
+          font-weight: 800;
+          text-align: center;
+          padding-top: toRem(60);
+        }
+
+        span {
+          color: #e93223;
+
+          @include media('<=phone-tab') {
+            font-weight: 800;
+          }
+        }
+      }
+
+      &__text {
+        font-size: toRem(11.21);
+        font-weight: 400;
+        line-height: toRem(18.84);
+        text-align: left;
+
+        color: #000000;
+
+        @include media('<=phone-tab') {
+          width: toRem(272);
+          text-align: center;
+          margin: 0 auto;
+
+          font-size: toRem(16);
+          line-height: toRem(22.5);
+        }
+
+        span {
+          color: #e93223;
+          font-weight: 700;
+
+          @include media('<=phone-tab') {
+            color: #000000;
+            font-weight: 400;
+          }
+        }
+      }
+    }
+
+    &__bottom {
+      display: flex;
+      align-items: center;
+      gap: toRem(15);
+      padding-top: toRem(16);
+      border-top: toRem(0.8) solid #cbd5e1;
+      width: fit-content;
+
+      @include media('<=phone-tab') {
+        margin: 0 auto;
+        margin-top: toRem(30);
+      }
+
+      img {
+        width: toRem(28);
+        height: toRem(28);
+        cursor: pointer;
+      }
+    }
+
+    &__icon {
+      width: toRem(223.14);
+      height: toRem(263.1);
+      position: absolute;
+      right: toRem(310);
+      bottom: toRem(16);
+
+      @include media('<=tablet') {
+        display: none;
+      }
+    }
+  }
+
+  &__waitRightBg {
+    min-width: 50%;
+    height: toRem(550);
+    background-image: url('../../assets/images/waitlist.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    border-bottom-left-radius: toRem(86.5);
+    z-index: 10;
+
+    @include media('<=tablet') {
+      height: toRem(530);
+    }
+
+    @include media('<=phone-tab') {
+      height: toRem(500);
+    }
+  }
+
   &__heading {
     font-weight: 600;
     font-size: toRem(48);

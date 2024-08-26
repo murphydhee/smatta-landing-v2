@@ -9,9 +9,13 @@ import { Popover } from '@radix-ui/themes';
 import Modal from './Modal';
 import BusinessWaitlistModal from './BusinessWaitlistModal';
 import TalentWaitlistModal from './TalentWaitlistModal';
+import { useWaitlistStore } from '@/store/waitlistStore';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const showJoinWaitlistSuccessful = useWaitlistStore(
+    (state) => state.showJoinWaitlistSuccessful,
+  );
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
@@ -101,10 +105,13 @@ const Header = () => {
           </Popover.Content>
         </Popover.Root>
       </div>
-      <Modal.Window name="businessWaitlist">
+      <Modal.Window
+        name="businessWaitlist"
+        waitlist={showJoinWaitlistSuccessful}
+      >
         <BusinessWaitlistModal />
       </Modal.Window>
-      <Modal.Window name="talentWaitlist">
+      <Modal.Window name="talentWaitlist" waitlist={showJoinWaitlistSuccessful}>
         <TalentWaitlistModal />
       </Modal.Window>
     </Modal>
