@@ -80,40 +80,24 @@ const Header = () => {
         </div>
       </div>
       <div className={`mobile-menu ${isMenuOpen ? 'open' : ''}`}>
-        <p className="mobile-menu__text">Why Colonees</p>
-        <p className="mobile-menu__text">Business</p>
-        <p className="mobile-menu__text">Talent</p>
+        <SLink to="about" smooth={true} onClick={toggleMenu}>
+          <p className="mobile-menu__text">Why Colonees</p>
+        </SLink>
+        <SLink to="cta" smooth={true} onClick={toggleMenu}>
+          <p className="mobile-menu__text">Business</p>
+        </SLink>
+        <SLink to="cta" smooth={true} onClick={toggleMenu}>
+          <p className="mobile-menu__text">Talent</p>
+        </SLink>
 
-        <Popover.Root>
-          <Popover.Trigger>
-            <button className="mobile-menu__button">
-              <p className="mobile-menu__button__text">Join Waitlist</p>
-              <Image
-                className="mobile-menu__button__arrow"
-                src={arrowDown}
-                alt="arrow down"
-              />
-            </button>
-          </Popover.Trigger>
-          <Popover.Content>
-            <div className="header__popover">
-              <Modal.Open opens="businessWaitlist">
-                <div className="header__popover__inner">
-                  <p className="header__popover__inner__text header__popover__inner__text--first">
-                    Join as a business
-                  </p>
-                </div>
-              </Modal.Open>
-              <Modal.Open opens="talentWaitlist">
-                <div className="header__popover__inner">
-                  <p className="header__popover__inner__text">
-                    Join as a talent
-                  </p>
-                </div>
-              </Modal.Open>
-            </div>
-          </Popover.Content>
-        </Popover.Root>
+        {/* <button className="mobile-menu__button">
+          <p className="mobile-menu__button__text">Join Waitlist</p>
+          <Image
+            className="mobile-menu__button__arrow"
+            src={arrowDown}
+            alt="arrow down"
+          />
+        </button> */}
       </div>
       <Modal.Window
         name="businessWaitlist"

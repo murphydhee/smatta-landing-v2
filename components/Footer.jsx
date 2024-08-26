@@ -33,11 +33,15 @@ const Footer = () => {
           <div className="quick__links__section">
             <div className="footer__quick__links">
               <div>
-                <a className="footer__sub__text">Home</a>
+                <SLink to="hero" smooth={true} className="footer__sub__text">
+                  Home
+                </SLink>
               </div>
 
               <div href="/privacy-policy">
-                <a className="footer__sub__text">About</a>
+                <SLink to="about" smooth={true} className="footer__sub__text">
+                  About
+                </SLink>
               </div>
             </div>
             <div className="footer__quick__links">
