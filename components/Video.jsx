@@ -1,17 +1,17 @@
-import React, { useState } from "react";
-import "@/styles/components/Video.scss";
+import React, { useState } from 'react';
+import '@/styles/components/Video.scss';
 
 const Video = () => {
   const [isPlaying, setIsPlaying] = useState(false);
 
   const handlePlay = () => {
-    const video = document.getElementById("vid-col");
+    const video = document.getElementById('vid-col');
     video.play();
     setIsPlaying(true);
   };
 
   return (
-    <section>
+    <section id="video">
       <div className="video__layout">
         {/*VIDEO SECTION HEADER TEXT*/}
         <div className="video__layout__header__text">

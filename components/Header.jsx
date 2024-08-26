@@ -10,6 +10,8 @@ import Modal from './Modal';
 import BusinessWaitlistModal from './BusinessWaitlistModal';
 import TalentWaitlistModal from './TalentWaitlistModal';
 import { useWaitlistStore } from '@/store/waitlistStore';
+import { Link as SLink } from 'react-scroll';
+import Link from 'next/link';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -25,11 +27,19 @@ const Header = () => {
     <Modal>
       <div className="header__placeholder" />
       <div className="header">
-        <Image src={logo} alt="colonees logo" className="header__logo" />
+        <Link href="/">
+          <Image src={logo} alt="colonees logo" className="header__logo" />
+        </Link>
         <div className="header__mid">
-          <p className="header__mid__text">Why Colonees</p>
-          <p className="header__mid__text">Business</p>
-          <p className="header__mid__text">Talent</p>
+          <SLink to="about" smooth={true}>
+            <p className="header__mid__text">Why Colonees</p>
+          </SLink>
+          <SLink to="cta" smooth={true}>
+            <p className="header__mid__text">Business</p>
+          </SLink>
+          <SLink to="cta" smooth={true}>
+            <p className="header__mid__text">Talent</p>
+          </SLink>
         </div>
         <Popover.Root>
           <Popover.Trigger>

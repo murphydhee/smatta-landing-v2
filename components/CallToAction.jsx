@@ -37,7 +37,7 @@ const CallToAction = () => {
   }
 
   return (
-    <div className="cta">
+    <div className="cta" id="cta">
       <div className="cta__top">
         <Image
           onClick={handleToggle}

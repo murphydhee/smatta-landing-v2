@@ -1,13 +1,13 @@
-import React from "react";
-import "@/styles/components/Footer.scss";
-import logo from "@/assets/svgs/logo-white.svg";
-import arrow from "@/assets/svgs/right-arrow-icon.svg";
-import Linkedin from "@/assets/svgs/Linkedin.svg";
-import Image from "next/image";
-import Twitter from "@/assets/svgs/Twitter.svg";
-import Facebook from "@/assets/svgs/facebook.svg";
-import Instagram from "@/assets/svgs/Instagram.svg";
-
+import React from 'react';
+import '@/styles/components/Footer.scss';
+import logo from '@/assets/svgs/logo-white.svg';
+import arrow from '@/assets/svgs/right-arrow-icon.svg';
+import Linkedin from '@/assets/svgs/Linkedin.svg';
+import Image from 'next/image';
+import Twitter from '@/assets/svgs/Twitter.svg';
+import Facebook from '@/assets/svgs/facebook.svg';
+import Instagram from '@/assets/svgs/Instagram.svg';
+import { Link as SLink } from 'react-scroll';
 
 const Footer = () => {
   return (
@@ -32,12 +32,16 @@ const Footer = () => {
           </div>
           <div className="quick__links__section">
             <div className="footer__quick__links">
-              <div href="/">
-                <a className="footer__sub__text">Home</a>
-              </div>
-              <div href="/privacy-policy">
-                <a className="footer__sub__text">About</a>
-              </div>
+              <SLink to="hero" smooth={true}>
+                <div>
+                  <a className="footer__sub__text">Home</a>
+                </div>
+              </SLink>
+              <SLink to="about" smooth={true}>
+                <div href="/privacy-policy">
+                  <a className="footer__sub__text">About</a>
+                </div>
+              </SLink>
             </div>
             <div className="footer__quick__links">
               <div href="/about">

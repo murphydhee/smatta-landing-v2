@@ -6,11 +6,9 @@ import arrowDown from '@/assets/svgs/arrow-down.svg';
 
 const AboutUs = () => {
   return (
-    <div className="aboutUs">
+    <div className="aboutUs" id="about">
       <div className="aboutUs__top">
-        <p className="aboutUs__top__heading" >
-          Who can use Colonees AI?
-        </p>
+        <p className="aboutUs__top__heading">Who can use Colonees AI?</p>
         <div className="aboutUs__top__textBox">
           <p className="aboutUs__top__textBox__text">
             Colonees is an AI for building and managing winning teams. Period!

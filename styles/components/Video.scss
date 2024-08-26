@@ -18,8 +18,8 @@
   @include media('<=phone-tab') {
     width: 100%;
     padding: 0.8em;
-    padding-left: toRem(5);
-    padding-right: toRem(5);
+    padding-left: toRem(20);
+    padding-right: toRem(20);
     min-height: fit-content;
   }
 
@@ -54,11 +54,14 @@
 .video__card {
   width: toRem(1280);
   height: toRem(623);
-  padding: 2em;
-  border-radius: 50px;
+  padding: 0;
+  padding-top: toRem(20);
+  border-radius: toRem(50);
+  background-color: #f7f7f7;
+  overflow: hidden;
 
   @media screen and (max-width: 765px) {
     width: 100%;
-    padding: 1em;
+    padding: toRem(0);
   }
 }

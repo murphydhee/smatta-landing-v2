@@ -7,6 +7,7 @@ import Image from 'next/image';
 import heroImage from '@/assets/images/heroImage.webp';
 import { gsap } from '@/lib/gsap';
 import useIsomorphicLayoutEffect from '@/hooks/useIsomorphicLayoutEffect';
+import { Link as SLink } from 'react-scroll';
 
 const Hero = () => {
   const containerRef = useRef(null);
@@ -27,7 +28,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <div className="hero" ref={containerRef}>
+    <div className="hero" id="hero" ref={containerRef}>
       <div className="hero__top">
         <p className="hero__top__heading">
           AI for building and managing winning teams
@@ -37,19 +38,23 @@ const Hero = () => {
           Africa that will redefine the hiring and global work process.{' '}
         </p>
         <div className="hero__top__buttonWrapper">
-          <button className="hero__top__buttonWrapper__buttonLeft">
-            <p className="hero__top__buttonWrapper__buttonLeft__text">
-              Watch Demo
-            </p>
-            <Image
-              className="hero__top__buttonWrapper__buttonLeft__icon"
-              src={play}
-              alt="play icon"
-            />
-          </button>
-          <button className="hero__top__buttonWrapper__buttonRight">
-            Learn More
-          </button>
+          <SLink to="video" smooth={true}>
+            <button className="hero__top__buttonWrapper__buttonLeft">
+              <p className="hero__top__buttonWrapper__buttonLeft__text">
+                Watch Demo
+              </p>
+              <Image
+                className="hero__top__buttonWrapper__buttonLeft__icon"
+                src={play}
+                alt="play icon"
+              />
+            </button>
+          </SLink>
+          <SLink to="features" smooth={true}>
+            <button className="hero__top__buttonWrapper__buttonRight">
+              Learn More
+            </button>
+          </SLink>
         </div>
       </div>
       <Image className="hero__image" src={heroImage} alt="hero frame" />
