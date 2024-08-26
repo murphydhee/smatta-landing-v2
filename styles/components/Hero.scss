@@ -65,6 +65,11 @@
         font-size: toRem(16.07);
         line-height: toRem(20.25);
         text-align: center;
+        width: 80%;
+      }
+
+      @include media('<=phone-tab') {
+        width: 100%;
       }
     }
 

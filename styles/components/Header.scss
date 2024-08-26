@@ -93,6 +93,7 @@
     position: relative;
     z-index: 100;
     padding: toRem(18) toRem(29);
+    margin: 0 auto;
 
     &__inner {
       cursor: pointer;
