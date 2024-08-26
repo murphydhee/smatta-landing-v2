@@ -165,7 +165,7 @@
 
     @include media('<=phone-tab') {
       width: toRem(278.89);
-      height: toRem(220);
+      height: auto;
     }
   }
 }
